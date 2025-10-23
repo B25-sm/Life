@@ -1,0 +1,122 @@
+.freshWater {
+  background: url(https://cdn.shopify.com/s/files/1/0792/4026/6016/files/appr_bg.png?v=1758263218) no-repeat center;
+  background-size: cover;
+  padding: 75px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.cmnTitle{
+  max-width: 400px;
+}
+
+.cmnTitle h2 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 40px;
+}
+
+.cmnTitle p {
+  color: #fff !important;
+}
+
+.apprList ul {
+  padding: 0;
+  margin: 0;
+}
+
+.apprList ul li {
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 35px;
+  vertical-align: middle;
+  color: white;
+  position: relative;
+}
+
+.apprList ul li:after {
+  position: absolute;
+  left: 0;
+  top: 15px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: white;
+  content: "";
+}
+
+.apprList ul li.lineCut:before {
+  position: absolute;
+  left: 0;
+  top: 53.5%;
+  width: 100%;
+  height: 2px;
+  border-radius: 50%;
+  background: red;
+  content: "";
+  z-index: 1;
+}
+
+.apprList ul lili {
+  margin-top: 27px;
+}
+
+@media only screen and (max-width: 1080.98px) {
+  .apprList ul lili {
+    margin-top: 15px;
+  }
+
+  .apprList ul li {
+    font-size: 21px;
+    line-height: 27px;
+  }
+
+  .apprList ul li.lineCut:before {
+    top: 57.5%;
+  }
+
+  .apprList ul li:after {
+    top: 12px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .apprList ul {
+    display: inline-flex;
+    flex-direction: column;
+  }
+
+  .freshWater {
+    padding: 55px 0;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .apprList ul li {
+    font-size: 17px;
+    line-height: 24px;
+  }
+
+  .apprList ul lili {
+    margin-top: 7px;
+  }
+
+  .apprList ul li:after {
+    top: 8px;
+  }
+
+  .apprList ul li.lineCut:before {
+    top: 52.5%;
+  }
+}
+
+@media only screen and (max-width: 420.98px) {
+  .apprList ul li {
+    font-size: 15px;
+    line-height: 20px;
+  }
+}

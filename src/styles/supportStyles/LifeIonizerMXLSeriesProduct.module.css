@@ -1,0 +1,95 @@
+/* Rich Text Section Styles - extracted from original */
+.richTextSection {
+  margin-bottom: 0;
+}
+
+.section {
+  background: transparent;
+}
+
+.container {
+  max-width: var(--page-width, 1200px);
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.maxWidthTextLarge {
+  max-width: 100%;
+}
+
+.sectionHeading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.containedHeading {
+  display: inline-block;
+  color: #333;
+}
+
+.sectionContent {
+  margin-top: 1rem;
+}
+
+.description {
+  margin: 1rem 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Custom Liquid Section Styles - extracted from original */
+.customLiquidSection {
+  margin-top: 0;
+}
+
+.customImgLinks {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.customImgLinks01 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1 1 calc(33% - 20px);
+  max-width: calc(33% - 20px);
+}
+
+.customImgLinks01 a {
+  text-decoration: none;
+}
+
+.manualImage {
+  width: 100%;
+  height: auto;
+  transition-duration: 0.3s;
+  transition-property: transform;
+  transform: scale(1);
+}
+
+.customImgLinks01 a:hover .manualImage {
+  transform: scale(0.9);
+}
+
+/* Responsive Design - extracted from original */
+@media screen and (max-width: 768px) {
+  .customImgLinks {
+    gap: 20px;
+  }
+
+  .customImgLinks01 {
+    flex: 1 1 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+  }
+
+  .customImgLinks01 h5 {
+    font-size: 18px;
+  }
+}

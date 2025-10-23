@@ -1,0 +1,174 @@
+/* Benefits Every Glass Section */
+.benefitWrap {
+  padding-bottom: 100px;
+}
+
+.benefitsEveryGlass {
+  background-image: url(https://cdn.shopify.com/s/files/1/0792/4026/6016/files/fade_bg.webp?v=1758173284);
+  background-position: top 45px center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 200px;
+}
+
+.lotieHolder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.benefitWrap .row > *:first-child .lotieHolder {
+  align-items: flex-start;
+}
+
+.lotieBox h4 {
+  margin: 0;
+  padding: 15px 0 0;
+  max-width: 260px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+  text-transform: capitalize;
+  color: #000000;
+}
+
+.benefitWrap .healthBenefitsImg {
+  height: 100%;
+}
+
+.benefitWrap .healthBenefitsImg img {
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.benefitWrap .row > *:last-child .lotieHolder {
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 200px;
+}
+
+/* Grid System */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.colMd4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  padding: 0 15px;
+}
+
+.col12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1300.98px) {
+  .benefitsEveryGlass {
+    padding-top: 75px;
+  }
+
+  .benefitWrap .healthBenefitsImg img {
+    height: 85% !important;
+  }
+
+  .lotieBox h4 {
+    font-size: 23px;
+  }
+
+  .benefitWrap .healthBenefitsImg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media only screen and (max-width: 1199.98px) {
+  .benefitsEveryGlass {
+    padding-top: 40px;
+  }
+
+  .lotieBox h4 {
+    font-size: 20px;
+    line-height: 120%;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .benefitWrap .healthBenefitsImg img {
+    height: auto !important;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .lotieHolder {
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 70px;
+  }
+
+  .benefitWrap {
+    padding-bottom: 80px;
+  }
+
+  .benefitsEveryGlass {
+    padding-top: 0;
+  }
+
+  .benefitWrap .row > *:last-child .lotieHolder {
+    gap: 70px;
+  }
+
+  .benefitWrap .healthBenefitsImg {
+    position: relative;
+    margin-bottom: -50px;
+    padding-top: 20px;
+  }
+
+  .benefitWrap .healthBenefitsImg img {
+    height: 100% !important;
+  }
+
+  .lotieBox lottie-player {
+    height: 115px !important;
+    width: 115px !important;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .lotieBox {
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .lotieBox h4 {
+    font-size: 18px;
+    line-height: 120%;
+  }
+
+  .benefitsEveryGlass {
+    margin-top: -25px;
+  }
+
+  .benefitWrap {
+    padding-bottom: 60px;
+  }
+}

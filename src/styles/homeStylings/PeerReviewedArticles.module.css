@@ -1,0 +1,168 @@
+/* Peer Reviewed Articles Section */
+.hmFaqSection {
+  padding-bottom: 100px;
+}
+
+.hmFaqSection .cmnTitle h2 {
+  color: black;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.col12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.eachCustomAccordionItem  .eachCustomAccordionItem {
+  margin-top: 28px;
+}
+
+.eachCustomAccordionItemWrapper {
+  min-height: 84px;
+  border-radius: 29px;
+  border: 1px solid #00B5E2;
+  background: #EDF1F1;
+  padding: 22px 35px;
+  margin-bottom: 20px;
+  box-shadow: 0px 10px 30px 0px #00000014;
+}
+
+.eachCustomAccordionItem.active .eachCustomAccordionItemWrapper .accArw {
+  background: #ffffff;
+}
+
+.eachCustomAccordionItem.active .eachCustomAccordionItemWrapper .accArw svg path {
+  fill: #00B5E2;
+}
+
+.accArw svg path {
+  fill: #fff;
+}
+
+.customAccordionHead {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 38px;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.eachCustomAccordionItem.active .eachCustomAccordionItemWrapper {
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+}
+
+.customAccordionBody {
+  overflow: hidden;
+  transition: max-height 0.4s ease-in-out;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 0;
+}
+
+.accArw {
+  min-width: 38px;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+}
+
+.customAccordionBody > * {
+  padding-top: 20px;
+}
+
+.customAccordionBody > *  * {
+  padding-top: 7px;
+}
+
+.customAccordionBody a {
+  display: inline-block;
+  color: #000;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.customAccordionBody a:hover {
+  color: white;
+}
+
+.eachCustomAccordionItem .eachCustomAccordionItemWrapper  p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 0;
+  color: #3D3D3D;
+  padding-left: 35px;
+}
+
+.eachCustomAccordionItem  .eachCustomAccordionItem {
+  margin-top: 28px;
+}
+
+.eachCustomAccordionItem.active .eachCustomAccordionItemWrapper .customAccordionHead, 
+.eachCustomAccordionItem.active .eachCustomAccordionItemWrapper .customAccordionBody {
+  color: #ffffff;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1080.98px) {
+  .customAccordionHead {
+    font-size: 23px;
+    line-height: 30px;
+  }
+
+  .eachCustomAccordionItemWrapper {
+    min-height: 75px;
+    padding: 15px 35px;
+  }
+
+  .eachCustomAccordionItem .eachCustomAccordionItemWrapper  p {
+    padding-left: 15px;
+  }
+
+  .hmFaqSection {
+    padding-bottom: 60px;
+  }
+}
+
+@media only screen and (max-width: 840.98px) {
+  .eachCustomAccordionItemWrapper {
+    min-height: unset;
+    padding: 15px 20px 15px 25px;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .customAccordionHead {
+    font-size: 20px;
+  }
+
+  .eachCustomAccordionItemWrapper {
+    margin-bottom: 12px;
+  }
+}

@@ -1,0 +1,216 @@
+/* Testimonial Carousel Section */
+.testimonialCarousel .cmnTitle h2 {
+  color: black;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.happySliderWrapper {
+  position: relative;
+}
+
+.happyBx {
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.happyBxImg {
+  padding-bottom: 30px;
+}
+
+.happyBxImg img {
+  min-width: 100px;
+  max-width: 100px;
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  border-radius: 50%;
+  border: 3px solid #00B0A7;
+}
+
+.happyText h4 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  color: #3D3D3D;
+  margin-bottom: 15px;
+}
+
+.happyText h5 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  color: #3D3D3D;
+  margin-bottom: 22px;
+}
+
+.happyText p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #3D3D3D;
+}
+
+.happyBx::after {
+  position: absolute;
+  left: 0;
+  top: 35px;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background-image: url("data:image/svgxml,%3Csvg width='702' height='382' viewBox='0 0 702 382' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg filter='url(%23filter0_d_2028_11)'%3E%3Crect x='10' y='34' width='682' height='314' rx='20' fill='white'/%3E%3C/g%3E%3Cg filter='url(%23filter1_d_2028_11)'%3E%3Crect x='26' y='20' width='650' height='342' rx='20' fill='white'/%3E%3C/g%3E%3Cg filter='url(%23filter2_d_2028_11)'%3E%3Crect x='45' y='10' width='612' height='362' rx='20' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3Cfilter id='filter0_d_2028_11' x='0' y='24' width='702' height='334' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset/%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3CfeComposite in2='hardAlpha' operator='out'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_2028_11'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_2028_11' result='shape'/%3E%3C/filter%3E%3Cfilter id='filter1_d_2028_11' x='16' y='10' width='670' height='362' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset/%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3CfeComposite in2='hardAlpha' operator='out'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_2028_11'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_2028_11' result='shape'/%3E%3C/filter%3E%3Cfilter id='filter2_d_2028_11' x='35' y='0' width='632' height='382' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset/%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3CfeComposite in2='hardAlpha' operator='out'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_2028_11'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_2028_11' result='shape'/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E%0A");
+  z-index: -1;
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+.happyText {
+  max-width: 490px;
+  margin: 0 auto;
+  padding: 0 10px 65px;
+}
+
+.happySliderWrapper .swiper-button-next:after {
+  width: 70px;
+  height: 70px;
+  background-image: url("data:image/svgxml,%3Csvg width='89' height='89' viewBox='0 0 89 89' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg filter='url(%23filter0_d_506_1505)'%3E%3Ccircle cx='34.5' cy='34.5' r='34.5' transform='matrix(-1 0 0 1 79 10)' fill='white'/%3E%3C/g%3E%3Cpath d='M40.3086 36.5996L48.369 44.66L40.3086 52.7205' stroke='%233D3D3D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cdefs%3E%3Cfilter id='filter0_d_506_1505' x='0' y='0' width='89' height='89' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset/%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3CfeComposite in2='hardAlpha' operator='out'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_506_1505'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_506_1505' result='shape'/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E%0A");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  font-size: 0;
+}
+
+.happySliderWrapper .swiper-button-prev:after {
+  width: 70px;
+  height: 70px;
+  background-image: url("data:image/svgxml,%3Csvg width='89' height='89' viewBox='0 0 89 89' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg filter='url(%23filter0_d_506_1505)'%3E%3Ccircle cx='34.5' cy='34.5' r='34.5' transform='matrix(0.99993 -0.0118567 -0.0118567 -0.99993 10.4121 79.4062)' fill='white'/%3E%3C/g%3E%3Cpath d='M48.7832 52.3496L40.6278 44.3853L48.5921 36.2299' stroke='%233D3D3D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cdefs%3E%3Cfilter id='filter0_d_506_1505' x='0' y='0' width='89' height='89' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0' result='hardAlpha'/%3E%3CfeOffset/%3E%3CfeGaussianBlur stdDeviation='5'/%3E%3CfeComposite in2='hardAlpha' operator='out'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow_506_1505'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow_506_1505' result='shape'/%3E%3C/filter%3E%3C/defs%3E%3C/svg%3E%0A");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  font-size: 0;
+}
+
+.happySliderWrapper .swiper-button-next {
+  right: 100px;
+}
+
+.happySliderWrapper .swiper-button-prev {
+  left: 100px;
+}
+
+.happySliderWrapper .swiper-button-next, 
+.happySliderWrapper .swiper-button-prev {
+  width: 70px;
+  height: 70px;
+  z-index: 5;
+}
+
+.happySliderWrapper .swiper-button-prev.swiper-button-disabled {
+  opacity: 1;
+  cursor: pointer;
+  pointer-events: all;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1080.98px) {
+  .happySliderWrapper .swiper-button-prev {
+    left: 60px;
+  }
+
+  .happySliderWrapper .swiper-button-next {
+    right: 60px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .happySliderWrapper .swiper-button-prev {
+    left: 0px;
+  }
+
+  .happySliderWrapper .swiper-button-next {
+    right: 0px;
+  }
+
+  .happySliderWrapper .swiper-button-next, 
+  .happySliderWrapper .swiper-button-prev {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .happyBx {
+    box-shadow: 0px 0px 10px 0px #0000001A;
+    background: white;
+    border-radius: 20px;
+    margin: 65px auto 20px;
+    padding-top: 10px;
+  }
+
+  .happySlider .swiper-slide {
+    padding: 0 60px;
+  }
+
+  .testimonialCarousel .cmnTitle h2 {
+    margin-bottom: 15px;
+  }
+
+  .happyText {
+    padding: 0 10px 40px;
+  }
+
+  .happyBxImg {
+    padding-bottom: 15px;
+    position: relative;
+    margin-top: -65px;
+  }
+
+  .happyBx::after {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 680.98px) {
+  .happyText {
+    padding: 0 20px 40px;
+  }
+}
+
+@media only screen and (max-width: 480.98px) {
+  .happySliderWrapper .swiper-button-next, 
+  .happySliderWrapper .swiper-button-prev {
+    width: 42px;
+    height: 42px;
+  }
+
+  .happySliderWrapper .swiper-button-prev {
+    left: -5px;
+  }
+
+  .happySliderWrapper .swiper-button-next {
+    right: -5px;
+  }
+
+  .happySlider .swiper-slide {
+    padding: 0 43px;
+  }
+
+  .happyText p {
+    font-size: 15px;
+    line-height: 23px;
+  }
+
+  .happyText {
+    padding: 0px 15px 40px;
+  }
+}

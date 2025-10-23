@@ -1,0 +1,223 @@
+/* Media Sections Styles */
+.mediaSections {
+  position: relative;
+  width: 100%;
+}
+
+.mediaSection {
+  position: relative;
+  width: 100%;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mediaWithText {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  --media-width: 20%;
+}
+
+.mediaWithText.reverse {
+  flex-direction: row-reverse;
+}
+
+.mediaWithTextMedia {
+  position: relative;
+  flex: 0 0 var(--media-width);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  transform: scale(var(--media-scale, 1.0));
+}
+
+.media {
+  width: 100%;
+  position: relative;
+}
+
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mediaWithTextText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.sectionHeading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #000;
+}
+
+.sectionContent {
+  max-width: 100%;
+}
+
+.sectionContent p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #000;
+}
+
+/* Color schemes */
+.mediaSection:nth-child(1) {
+  background: #6dd1f8;
+  color: #000;
+}
+
+.mediaSection:nth-child(2) {
+  background: #6dd1f8;
+  color: #000;
+}
+
+.mediaSection:nth-child(3) {
+  background: #6dd1f8;
+  color: #000;
+}
+
+.mediaSection:nth-child(4) {
+  background: #6dd1f8;
+  color: #000;
+  padding: 40px 0;
+}
+
+.mediaSection:nth-child(5) {
+  background: #6dd1f8;
+  color: #000;
+}
+
+/* Specific styling for different sections */
+.mediaSection:nth-child(1) .mediaWithTextMedia {
+  margin-top: -100px;
+  margin-bottom: -50px;
+  margin-right: 470px;
+}
+
+.mediaSection:nth-child(2) .mediaWithTextText {
+  max-width: 30%;
+  margin: 0;
+  margin-left: 150px;
+}
+
+.mediaSection:nth-child(3) .mediaWithTextMedia {
+  margin-top: -200px;
+}
+
+.mediaSection:nth-child(3) .mediaWithTextText {
+  max-width: 30%;
+  margin-right: 130px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.mediaSection:nth-child(3) {
+  margin-top: -50px;
+  background-image: url("https://cdn.shopify.com/s/files/1/0792/4026/6016/files/Yellow_Bar.png?v=1741814833");
+  background-position: top center;
+  padding-top: 150px;
+  background-repeat: no-repeat;
+}
+
+.mediaSection:nth-child(4) .mediaWithTextMedia {
+  margin-top: -200px;
+}
+
+.mediaSection:nth-child(4) .mediaWithTextText {
+  max-width: 30%;
+  margin-left: 150px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.mediaSection:nth-child(4) {
+  margin-top: -20px;
+  background-image: url("https://cdn.shopify.com/s/files/1/0792/4026/6016/files/Yellow_Bar.png?v=1741814833");
+  background-position: top center;
+  padding-top: 150px;
+  background-repeat: no-repeat;
+}
+
+.mediaSection:nth-child(5) .mediaWithTextMedia {
+  margin-top: -60px;
+  margin-bottom: -50px;
+  margin-right: 470px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .mediaSection:nth-child(1) .mediaWithText,
+  .mediaSection:nth-child(5) .mediaWithText {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+  
+  .mediaWithText {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .mediaWithTextMedia {
+    flex: none;
+    width: 100%;
+  }
+  
+  .mediaWithTextText {
+    flex: none;
+    width: 100%;
+  }
+  
+  .mediaSection:nth-child(2) .mediaWithTextText,
+  .mediaSection:nth-child(3) .mediaWithTextText,
+  .mediaSection:nth-child(4) .mediaWithTextText {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .mediaSection:nth-child(1) .mediaWithTextMedia,
+  .mediaSection:nth-child(5) .mediaWithTextMedia {
+    margin: 0;
+  }
+  
+  .mediaSection:nth-child(3) .mediaWithTextMedia,
+  .mediaSection:nth-child(4) .mediaWithTextMedia {
+    margin-top: 0;
+  }
+  
+  .mediaSection:nth-child(3),
+  .mediaSection:nth-child(4) {
+    background-image: none;
+    padding-top: 40px;
+    margin-top: 0;
+  }
+}

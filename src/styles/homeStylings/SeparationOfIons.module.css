@@ -1,0 +1,222 @@
+/* Separation of Ions Section */
+.separationOfIons .container > .row {
+  align-items: center;
+}
+
+.counterImgWrap .row > *:last-child {
+  margin-top: 15px;
+}
+
+.counterImg svg {
+  width: 100%;
+}
+
+.counterImgWrap .row > * {
+  align-self: flex-end;
+}
+
+.counterImg img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.separationOfIons .cmnTitle h2 {
+  color: black;
+}
+
+.counterWrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 15px 70px;
+}
+
+.counterNum.counters {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 54px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+
+.countContent p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-top: 15px;
+  margin-bottom: 0;
+  color: black;
+}
+
+.counterHolder {
+  display: inline-flex;
+  align-items: center;
+}
+
+.counterPart {
+  position: relative;
+}
+
+.counterPart:after {
+  position: absolute;
+  right: -35px;
+  top: 0;
+  height: 90px;
+  width: 2px;
+  background-image: url("data:image/svgxml,%3Csvg width='1' height='91' viewBox='0 0 1 91' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cline x1='0.5' y1='0.5' x2='0.499996' y2='90.5' stroke='%2300B0A7' stroke-linecap='round'/%3E%3C/svg%3E%0A");
+  content: "";
+}
+
+.counterWrapper .counterPart:last-child:after {
+  display: none;
+}
+
+.counterContent {
+  padding-left: 15px;
+}
+
+.separationOfIons {
+  padding: 100px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.colLg6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 15px;
+}
+
+.colMd5 {
+  flex: 0 0 41.666667%;
+  max-width: 41.666667%;
+}
+
+.colMd7 {
+  flex: 0 0 58.333333%;
+  max-width: 58.333333%;
+}
+
+.col8 {
+  flex: 0 0 66.666667%;
+  max-width: 66.666667%;
+  padding: 0 15px;
+}
+
+.col4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  padding: 0 15px;
+}
+
+.col12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1199.98px) {
+  .counterNum.counters {
+    font-size: 35px;
+    line-height: 45px;
+  }
+
+  .countContent p {
+    font-size: 16px;
+    line-height: 21px;
+    padding-top: 7px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .separationOfIons .cmnTitle h2 {
+    margin-bottom: 15px;
+  }
+
+  .counterImg svg {
+    height: 100%;
+  }
+
+  .separationOfIons {
+    padding: 80px 0;
+  }
+
+  .colLg6 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .colMd5 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .colMd7 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .counterContent {
+    margin-top: 25px;
+    padding: 0 10px;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .separationOfIons {
+    padding: 60px 0 70px;
+  }
+
+  .counterWrapper {
+    gap: 15px 50px;
+  }
+
+  .counterPart:after {
+    right: -20px;
+  }
+}
+
+@media only screen and (max-width: 420.98px) {
+  .counterNum.counters {
+    font-size: 30px;
+    line-height: 37px;
+  }
+
+  .countContent p {
+    font-size: 15px;
+  }
+}
+
+@media only screen and (max-width: 390.98px) {
+  .counterWrapper {
+    justify-content: center;
+    gap: 20px 50px;
+    flex-wrap: wrap;
+  }
+
+  .counterPart:after {
+    display: none;
+  }
+
+  .countContent {
+    text-align: center;
+  }
+}

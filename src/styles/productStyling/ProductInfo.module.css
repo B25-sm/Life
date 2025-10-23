@@ -1,0 +1,381 @@
+/* Product Info Styles - Original CSS from HTML */
+.productInfo {
+  position: sticky;
+  top: 2rem;
+  background: white;
+  padding: 4rem 10rem 3rem 3rem;
+  border-left: 1px solid #ccc;
+}
+
+.productInfoInner {
+  /* Inner container styles */
+}
+
+.productInfoHeader {
+  margin-bottom: 1.5rem;
+}
+
+.productInfoTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.productInfoPrice {
+  margin-bottom: 1rem;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.priceLarge {
+  font-size: 1.5rem;
+}
+
+.priceCurrent {
+  font-size: 2rem;
+  font-weight: 700; 
+}
+
+.priceCompare {
+  font-size: 1.25rem;
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.productInfoBody {
+  /* Body container styles */
+}
+
+.productInfoDescription {
+  margin-bottom: 1.5rem;
+}
+
+.productInfoDescription p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.productInfoVariants {
+  margin-bottom: 1.5rem;
+}
+
+.variantPicker {
+  /* Variant picker styles */
+}
+
+.variantPickerFieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.variantPickerLegend {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.variantPickerOptions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.variantPickerInput {
+  display: none;
+}
+
+.variantPickerLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.variantPickerLabel:hover {
+  border-color: #3b82f6;
+}
+
+.variantPickerInput:checked  .variantPickerLabel {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+}
+
+.variantPickerColor {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+}
+
+.variantPickerText {
+  font-weight: 500;
+  color: #374151;
+}
+
+.productInfoQuantity {
+  margin-bottom: 1.5rem;
+}
+
+.quantityLabel {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.quantityInput {
+  display: flex;
+  align-items: center;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.quantityInputBtn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #f9fafb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quantityInputBtn:hover {
+  background: #e5e7eb;
+}
+
+.quantityInputBtnMinus {
+  border-right: 1px solid #e5e7eb;
+}
+
+.quantityInputBtnPlus {
+  border-left: 1px solid #e5e7eb;
+}
+
+.quantityInputField {
+  width: 60px;
+  height: 40px;
+  border: none;
+  text-align: center;
+  font-weight: 600;
+  background: white;
+}
+
+.quantityInputField:focus {
+  outline: none;
+}
+
+.productInfoActions {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btnPrimary {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: white;
+}
+
+.btnPrimary:hover {
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.btnSecondary {
+  background-color: #6b7280;
+  border-color: #6b7280;
+  color: white;
+}
+
+.btnSecondary:hover {
+  background-color: #4b5563;
+  border-color: #4b5563;
+}
+
+.btnFullWidth {
+  width: 100%;
+}
+
+.btnText {
+  /* Button text styles */
+}
+
+.btnLoading {
+  /* Loading state styles */
+}
+
+.addToCartBtn {
+  /* Add to cart specific styles */
+}
+
+.buyNowBtn {
+  /* Buy now specific styles */
+}
+
+.productInfoFeatures {
+  margin-bottom: 1.5rem;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.featureListItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.featureListIcon {
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+.featureListText {
+  font-weight: 500;
+  color: #374151;
+}
+
+.productInfoDetails {
+  /* Details container styles */
+}
+
+.collapsibleDetails {
+  /* Collapsible details styles */
+}
+
+.collapsibleDetailsToggle {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.collapsibleDetailsToggle:hover {
+  border-color: #3b82f6;
+}
+
+.collapsibleDetailsTitle {
+  font-weight: 600;
+  color: #374151;
+}
+
+.collapsibleDetailsIcon {
+  transition: transform 0.3s ease;
+}
+
+.collapsibleDetailsToggle[aria-expanded="true"] .collapsibleDetailsIcon {
+  transform: rotate(180deg);
+}
+
+.collapsibleDetailsContent {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.collapsibleDetailsContent[aria-expanded="true"] {
+  max-height: 500px;
+}
+
+.productDetails {
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  background: #f9fafb;
+}
+
+.productDetails h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #374151;
+}
+
+.productDetails ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.productDetails li {
+  padding: 0.25rem 0;
+  color: #4b5563;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .productInfo {
+    position: static;
+    margin-top: 1rem;
+  }
+  
+  .productInfoTitle {
+    font-size: 1.5rem;
+  }
+  
+  .priceCurrent {
+    font-size: 1.5rem;
+  }
+  
+  .productInfoActions {
+    flex-direction: column;
+  }
+}
+
+/* Utility Classes */
+.visuallyHidden {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

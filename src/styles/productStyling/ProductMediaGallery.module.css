@@ -1,0 +1,406 @@
+/* Product Media Gallery Styles - Original CSS from HTML */
+.productMedia {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.productMediaSlider {
+  /* Slider specific styles */
+}
+
+.mediaGallery {
+  position: relative;
+  width: 100%;
+}
+
+.mediaGalleryStatus {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.mediaGalleryViewer {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+  background: #f4f4f4;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.mediaViewer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.mediaViewerItem {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mediaViewerItem.isCurrentVariant {
+  opacity: 1;
+}
+
+.media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.mediaCover {
+  display: inline-flex;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.mediaZoom {
+  cursor: zoom-in;
+}
+
+.mediaZoomNotLoaded {
+  /* Zoom not loaded state */
+}
+
+.mediaZoomLink {
+  /* Zoom link styles */
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.imgFit {
+  object-fit: cover;
+}
+
+.imgFitContain {
+  object-fit: contain;
+}
+
+.wFull {
+  width: 100%;
+}
+
+.zoomImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.zoomImageContain {
+  object-fit: contain;
+}
+
+.noJsHidden {
+  /* No JS hidden styles */
+}
+
+.mediaCtrl {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  pointer-events: none;
+}
+
+.mediaCtrlLgDownStatic {
+  /* Large down static styles */
+}
+
+.mediaCtrlBtn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mediaCtrlBtn:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.mediaCtrlBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tapTarget {
+  /* Tap target styles */
+}
+
+.verticalCenter {
+  display: flex;
+  align-items: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.lgHidden {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .lgHidden {
+    display: none;
+  }
+}
+
+.visuallyHidden {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.mediaCtrlCounter {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.textSm {
+  font-size: 0.875rem;
+}
+
+.mediaCtrlCurrentItem {
+  font-weight: 600;
+}
+
+.mediaCtrlTotalItems {
+  font-weight: 500;
+}
+
+.loadingSpinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.loadingSpinnerOut {
+  opacity: 0;
+}
+
+.loadingSpinnerIn {
+  opacity: 1;
+}
+
+@keyframes spin {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.srOnly {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.mediaGalleryThumbs {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .mdBlock {
+    display: block;
+  }
+
+  .mediaGalleryThumbs {
+    display: block;
+    margin-top: 1rem;
+  }
+}
+
+.mediaThumbs {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.mediaThumbsItem {
+  flex-shrink: 0;
+}
+
+.mediaThumbsBtn {
+  width: 80px;
+  height: 80px;
+  border: 2px solid transparent;
+  background: none;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  position: relative;
+}
+
+.mediaThumbsBtn:hover {
+  border-color: #007bff;
+}
+
+.mediaThumbsBtn[aria-current="true"] {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.mediaThumbsBtn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mediaCtrl {
+    display: flex;
+  }
+
+  .mediaGalleryThumbs {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mediaCtrl {
+    display: none;
+  }
+
+  .mediaGalleryThumbs {
+    display: block;
+  }
+}
+
+/* Global utility classes */
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.flex {
+  display: flex;
+}
+
+.inlineFlex {
+  display: inline-flex;
+}
+
+.itemsCenter {
+  align-items: center;
+}
+
+.justifyBetween {
+  justify-content: space-between;
+}
+
+.wFull {
+  width: 100%;
+}
+
+.hFull {
+  height: 100%;
+}
+
+.top0 {
+  top: 0;
+}
+
+.left0 {
+  left: 0;
+}
+
+.right0 {
+  right: 0;
+}
+
+.overflowHidden {
+  overflow: hidden;
+}
+
+.pointerEventsNone {
+  pointer-events: none;
+}
+
+.noJsHidden {
+  /* No JS hidden styles */
+}

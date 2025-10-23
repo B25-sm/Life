@@ -1,0 +1,145 @@
+/* Product Page Styles - Original CSS from HTML */
+.productMain {
+  padding: 2rem 0;
+}
+
+.product {
+  margin-bottom: 2rem;
+}
+
+.productLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Sticky Add to Cart Panel */
+.stickyAtcPanel {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background: white;
+  border-top: 1px solid #e9ecef;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.stickyAtcPanel.stickyAtcPanelOut {
+  transform: translateY(100%);
+}
+
+.stickyAtcPanel.stickyAtcPanelIn {
+  transform: translateY(0);
+}
+
+.stickyAtcPanelContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stickyAtcPanelProduct {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.stickyAtcPanelProductImage {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.stickyAtcPanelProductImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stickyAtcPanelProductInfo {
+  flex: 1;
+}
+
+.stickyAtcPanelProductTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
+.stickyAtcPanelProductPrice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stickyAtcPanelProductPrice .priceCurrent {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #28a745;
+}
+
+.stickyAtcPanelProductPrice .priceWas {
+  font-size: 0.875rem;
+  color: #6c757d;
+  text-decoration: line-through;
+}
+
+.stickyAtcPanelActions {
+  flex-shrink: 0;
+}
+
+.stickyAtcPanelAddToCart {
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.stickyAtcPanelAddToCart:hover {
+  background: #0056b3;
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .productLayout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .stickyAtcPanelContent {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .stickyAtcPanelProduct {
+    width: 100%;
+  }
+  
+  .stickyAtcPanelActions {
+    width: 100%;
+  }
+  
+  .stickyAtcPanelAddToCart {
+    width: 100%;
+  }
+}
+
+/* Global utility classes moved to globals.css */

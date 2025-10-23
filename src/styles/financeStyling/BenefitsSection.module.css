@@ -1,0 +1,60 @@
+/* Benefits Section Styles */
+.richTextSection {
+  position: relative;
+  width: 100%;
+  margin-top: -50px;
+  padding-top: 70px;
+  margin-bottom: -100px;
+  padding-bottom: 30px;
+  background: #000;
+  color: #fff;
+  z-index: -1;
+}
+
+.section {
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.maxWidthTextLarge {
+  max-width: 100%;
+}
+
+.sectionContent {
+  width: 100%;
+}
+
+.sectionContent h3 {
+  font-size: 70px;
+  color: #fff;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .sectionContent h3 {
+    font-size: 30px;
+    color: #fff;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+    text-align: center;
+  }
+  
+  .sectionContent h3 {
+    font-size: 2.5rem;
+  }
+}

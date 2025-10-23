@@ -1,0 +1,21 @@
+
+/* Calendly widget styles - minimal styling as the widget handles its own appearance */
+.section {
+  position: relative;
+}
+
+.section--full-width {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.calendly-inline-widget {
+  width: 100%;
+  min-width: 320px;
+  height: 700px;
+}

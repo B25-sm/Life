@@ -1,0 +1,49 @@
+/* Finance Image Styles */
+.imageBannerSection {
+  position: relative;
+  width: 100%;
+  background: none;
+  --color-scheme-white-text: 255 255 255;
+  --color-scheme-white-hover: 230 230 230;
+  --color-scheme-white-text-contrast: 0 0 0;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+}
+
+.imageBanner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.imageBanner::after {
+  content: '';
+  padding-top: 40.02954209748892%;
+}
+
+.imageBannerImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50.0% 50.0%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .imageBanner::after {
+    padding-top: 50%;
+  }
+}

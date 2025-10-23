@@ -1,0 +1,41 @@
+/* Product Breadcrumbs Styles - Original CSS from HTML */
+.productBreadcrumbs {
+  padding:0;
+}
+
+.breadcrumbs {
+  margin-bottom: 1rem;
+}
+
+.breadcrumbsList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breadcrumbsListLink {
+  color: #6c757d;
+  text-decoration: none;
+  font-size: 0.7rem;
+}
+
+.breadcrumbsListLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbsListLink[aria-current="page"] {
+  color: #6c757d;
+  text-decoration: none;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  margin-left: 0.5rem;
+  color: #6c757d;
+}
+
+/* Global utility classes moved to globals.css */

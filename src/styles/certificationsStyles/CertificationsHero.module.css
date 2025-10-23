@@ -1,0 +1,46 @@
+/* Certifications Hero Section Styles */
+.heroSection {
+    padding: 60px 0;
+}
+
+.maxWidthLarge {
+    max-width: 100%;
+}
+
+.heroTitle {
+    font-family: Oswald, sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 58px;
+    color: #2A2B2A;
+    margin-bottom: 20px;
+}
+
+.heroContent p {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #3D3D3D;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 1199.98px) {
+    .heroTitle {
+        font-size: 35px;
+        line-height: 110%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .heroTitle {
+        font-size: 33px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .heroTitle {
+        font-size: 28px;
+        line-height: 120%;
+    }
+}

@@ -1,0 +1,181 @@
+/* Discover Live Hydrogen Section */
+.discoverLiveHydrogen {
+  padding-bottom: 70px;
+}
+
+.cmnTitle {
+  max-width: 670px;
+  margin: 0 auto;
+}
+
+.cmnTitle h2 {
+  color: #000000;
+  margin-bottom: 0;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .cmnTitle h2 {
+    font-size: 2rem;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.discoverSliderWrapper {
+  position: relative;
+}
+
+.discoverSliderWrapper .swiper-button-next,
+.discoverSliderWrapper .swiper-button-prev {
+  width: 58px;
+  height: 58px;
+  z-index: 1;
+}
+
+.discoverSliderWrapper .swiper-button-next {
+  right: -65px;
+}
+
+.discoverSliderWrapper .swiper-button-prev {
+  left: -65px;
+}
+
+.discoverSliderWrapper .swiper-button-next:after {
+  width: 58px;
+  height: 58px;
+  background-image: url("data:image/svgxml, %3Csvg width='58' height='58' viewBox='0 0 58 58' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='58' height='58' rx='29' fill='%234ECDC4'/%3E%3Cpath d='M41.8535 29.2598C42.0814 29.5202 42.0814 29.7806 41.8535 30.041L34.041 37.8535C33.9434 37.9512 33.8213 38 33.6748 38C33.5283 38 33.4062 37.9512 33.3086 37.8535C33.0482 37.5931 33.0482 37.3327 33.3086 37.0723L40.2422 30.1875H17.5371C17.3743 30.1875 17.2441 30.1305 17.1465 30.0166C17.0488 29.9027 17 29.7806 17 29.6504C17 29.5527 17.0244 29.4632 17.0732 29.3818C17.1221 29.3005 17.1872 29.2354 17.2686 29.1865C17.3499 29.1377 17.4395 29.1133 17.5371 29.1133H40.2422L33.3086 22.2285C33.0482 21.9681 33.04 21.7158 33.2842 21.4717C33.5283 21.2275 33.7806 21.2194 34.041 21.4473L41.8535 29.2598Z' fill='white' stroke='white'/%3E%3C/svg%3E%0A");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  font-size: 0;
+}
+
+.discoverSliderWrapper .swiper-button-prev:after {
+  width: 58px;
+  height: 58px;
+  background-image: url("data:image/svgxml, %3Csvg width='58' height='58' viewBox='0 0 58 58' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='58' height='58' rx='29' fill='%23FF6B6B'/%3E%3Cpath d='M16.1465 29.2598C15.9186 29.5202 15.9186 29.7806 16.1465 30.041L23.959 37.8535C24.0566 37.9512 24.1787 38 24.3252 38C24.4717 38 24.5938 37.9512 24.6914 37.8535C24.9518 37.5931 24.9518 37.3327 24.6914 37.0723L17.7578 30.1875H40.4629C40.6257 30.1875 40.7559 30.1305 40.8535 30.0166C40.9512 29.9027 41 29.7806 41 29.6504C41 29.5527 40.9756 29.4632 40.9268 29.3818C40.8779 29.3005 40.8128 29.2354 40.7314 29.1865C40.6501 29.1377 40.5605 29.1133 40.4629 29.1133H17.7578L24.6914 22.2285C24.9518 21.9681 24.96 21.7158 24.7158 21.4717C24.4717 21.2275 24.2194 21.2194 23.959 21.4473L16.1465 29.2598Z' fill='white' stroke='white'/%3E%3C/svg%3E%0A");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  font-size: 0;
+}
+
+.discoverBx {
+  padding: 30px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  margin: 30px 15px;
+  border-radius: 20px;
+  min-height: 360px;
+}
+
+.discoverBx:hover {
+  box-shadow: 0 4px 20px 0 #6A808940;
+}
+
+.discoverBx > * {
+  position: relative;
+  z-index: 5;
+}
+
+.discoverBx::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.discoverIcn {
+  width: 80px;
+  height: 80px;
+  box-shadow: -4px 4px 20px 0 #282B2C33;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+}
+
+.discoverBx h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 100%;
+  vertical-align: middle;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.discoverBx p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-bottom: 30px;
+  color: #3B3B3B;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1300.98px) {
+  .discoverLiveHydrogen {
+    padding: 0 100px 70px;
+  }
+
+  .discoverBx h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .discoverLiveHydrogen {
+    padding: 0 75px 50px;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .discoverSliderWrapper .swiper-button-next,
+  .discoverSliderWrapper .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+  }
+
+  .discoverSliderWrapper .swiper-button-next {
+    right: -35px;
+  }
+
+  .discoverSliderWrapper .swiper-button-prev {
+    left: -35px;
+  }
+
+  .discoverLiveHydrogen {
+    padding: 0 40px 30px;
+  }
+
+  .discoverBx {
+    padding: 25px 18px;
+  }
+}
+
+@media only screen and (max-width: 480.98px) {
+  .discoverLiveHydrogen {
+    padding: 0 32px 30px;
+  }
+}

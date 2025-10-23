@@ -1,0 +1,260 @@
+/* Dealer Content Styles */
+.richTextSection {
+  position: relative;
+  width: 100%;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.maxWidthTextLarge {
+  max-width: 100%;
+}
+
+.sectionHeading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+}
+
+.containedHeading {
+  display: inline-block;
+}
+
+.sectionContent {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.sectionContent p {
+  margin: 0 0 16px 0;
+}
+
+.sectionContent h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 24px 0 16px 0;
+  color: #000;
+}
+
+/* Testimonials Section */
+.testimonialsSection {
+  padding: 60px 0;
+}
+
+.testimonialsContainer {
+  display: flex;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.testimonials {
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.slideshow {
+  position: relative;
+  width: 100%;
+}
+
+.slideshowContainer {
+  display: flex;
+  position: relative;
+  transition: transform 0.5s ease-in-out;
+  width: 300%; /* 3 slides = 300% width */
+}
+
+.slide {
+  width: 33.333333%; /* 100% / 3 slides */
+  flex-shrink: 0;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.testimonial {
+  margin: 0;
+  text-align: center;
+}
+
+.testimonialQuote {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin: 0 0 48px 0;
+  font-style: italic;
+  position: relative;
+}
+
+.testimonialQuote::before {
+  content: '"';
+  font-size: 4rem;
+  color: #ccc;
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.testimonialQuote p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.testimonialAuthor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.authorImage {
+  overflow: hidden;
+  flex-shrink: 0;
+  margin-right: 16px;
+}
+
+.imageContainer {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.authorImg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.authorText {
+  text-align: left;
+}
+
+.authorName {
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  font-size: 1.1rem;
+}
+
+.authorTitle {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.slideshowControls {
+  display: flex;
+  justify-content: center;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pageBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  pointer-events: auto;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.pageBtn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.pageBtn.active .fgCircle {
+  fill: #333;
+}
+
+.pageBtn.active .bgCircle {
+  fill: #333;
+  opacity: 0.3;
+}
+
+.pageBtnCircle {
+  display: block;
+}
+
+.fgCircle {
+  fill: transparent;
+  transition: fill 0.2s ease;
+}
+
+.bgCircle {
+  fill: #ccc;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sectionHeading {
+    font-size: 2rem;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .testimonialQuote {
+    font-size: 1.25rem;
+  }
+  
+  .testimonialAuthor {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .authorImage {
+    margin-right: 0;
+    margin-bottom: 12px;
+  }
+  
+  .authorText {
+    text-align: center;
+  }
+  
+  .imageContainer {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .slide {
+    padding: 0 10px;
+  }
+  
+  .slideshowContainer {
+    width: 300%;
+  }
+}

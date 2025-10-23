@@ -1,0 +1,212 @@
+/* Client Testimonial Section */
+.clientTestimonial {
+  background: #EDF1F1;
+  padding: 80px 0 70px;
+}
+
+.cmnTitle h2 {
+  color: black;
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.cmnTitle {
+  max-width: 555px;
+  margin: 0 auto;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.tabContainer {
+  margin-top: 2rem;
+}
+
+.tabList {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  margin-bottom: 30px;
+  list-style: none;
+}
+
+.tabItem {
+  background: white;
+  position: relative;
+  border-radius: 110px;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 100%;
+  vertical-align: middle;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.tabItem a {
+  color: black;
+  display: inline-block;
+  padding: 14px 40px;
+  text-decoration: none !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.tabItem.active a {
+  color: white;
+}
+
+.tabItem:hover a {
+  color: black;
+}
+
+.tabItem.active,
+.tabItem:hover {
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  box-shadow: 0px 4px 50px 0px #6A808980;
+}
+
+.tabItem::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 110px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.tabImg a {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.tabImg a img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.tabBx h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+  vertical-align: middle;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.tabBx h6 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #3B3B3B;
+  margin-bottom: 0;
+}
+
+.tabContent .row > * {
+  padding: 0 15px !important;
+  margin-bottom: 30px;
+}
+
+.mobView {
+  display: none !important;
+}
+
+/* Grid System */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.colMd3 {
+  flex: 0 0 25%;
+  max-width: 25%;
+  padding: 0 15px;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1300.98px) {
+  .clientTestimonial {
+    padding: 65px 0 45px;
+  }
+
+  .tabBx h3 {
+    font-size: 25px;
+  }
+}
+
+@media only screen and (max-width: 1199.98px) {
+  .tabItem {
+    font-size: 17px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .tabBx h3 {
+    font-size: 21px;
+  }
+}
+
+@media only screen and (max-width: 680.98px) {
+  .tabList {
+    gap: 10px;
+  }
+
+  .tabItem {
+    font-size: 15px;
+  }
+
+  .tabItem a {
+    padding: 12px 25px;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .mobView {
+    display: block !important;
+  }
+
+  .clientTestimonial .tabContent .row {
+    display: none !important;
+  }
+
+  .tabBx {
+    margin: 0 25px;
+  }
+}
+
+@media only screen and (max-width: 480.98px) {
+  .tabList {
+    flex-wrap: wrap;
+  }
+
+  .tabItem a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .tabItem {
+    width: 45%;
+  }
+
+  .clientTestimonial {
+    padding: 55px 0 35px;
+  }
+}

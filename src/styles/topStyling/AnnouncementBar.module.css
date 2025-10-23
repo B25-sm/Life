@@ -1,0 +1,75 @@
+/* Announcement Bar Styles */
+.announcement {
+  --announcement-text-color: 255 255 255;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  color: rgb(var(--announcement-text-color));
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1001;
+}
+
+.container {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+}
+
+.textContainer {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.rte {
+  margin: 0;
+}
+
+.rte p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.rte strong {
+  font-weight: 700;
+}
+
+/* Mobile Styles */
+@media (max-width: 800px) {
+  .announcement {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .announcement {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .content {
+    min-height: 40px;
+  }
+}

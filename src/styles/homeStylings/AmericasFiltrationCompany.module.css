@@ -1,0 +1,202 @@
+/* Americas Filtration Company Section */
+.americasFiltrationCompany {
+  position: relative;
+  padding: 90px 0 30px;
+  padding-top: 0 !important;
+  margin-top: 50px;
+}
+
+.americasFiltrationCompany .row {
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.cmnTitle {
+  max-width: 630px;
+  margin: 0 auto;
+}
+
+.lottiePlayer {
+  position: relative;
+}
+
+.cmnTitle h2 {
+  text-shadow: 0px 4px 10px #0000001A;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 0;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .cmnTitle h2 {
+    font-size: 2rem;
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  margin-top: -40%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+}
+
+.rgtText p {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: white;
+  margin-bottom: 30px;
+  position: relative;
+  margin-left: -10px;
+}
+
+.lftImg img,
+.rgtImg img {
+  border: 10px solid white;
+  border-radius: 20px;
+}
+
+.rgtImg img {
+  width: 100%;
+}
+
+.rgtImg {
+  position: relative;
+}
+
+.rgtImg::after {
+  position: absolute;
+  left: 32px;
+  bottom: -35px;
+  width: 100%;
+  height: 260px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  box-shadow: 0px 2px 50px 0px #00000026;
+  border-radius: 20px;
+  z-index: -1;
+  content: "";
+}
+
+/* Grid System */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.colXl4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  padding: 0 15px;
+}
+
+.colXl7 {
+  flex: 0 0 58.333333%;
+  max-width: 58.333333%;
+  padding: 0 15px;
+}
+
+.colMd4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+}
+
+.colMd8 {
+  flex: 0 0 66.666667%;
+  max-width: 66.666667%;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1199.98px) {
+  .rgtText p {
+    margin-bottom: 15px;
+    margin-left: 0;
+  }
+
+  .rgtImg::after {
+    left: 25px;
+    bottom: -25px;
+  }
+
+  .americasFiltrationCompany {
+    padding: 60px 0px;
+  }
+
+  .container {
+    margin-top: -40%;
+    padding: 0 35px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .container {
+    margin-top: -35%;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .americasFiltrationCompany {
+    padding: 60px 0px 30px 0px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .row {
+    flex-direction: column-reverse;
+  }
+
+  .americasFiltrationCompany::after {
+    height: 600px;
+    background-size: 100% 100%;
+  }
+
+  .rgtImg {
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .lftImg img {
+    width: 100%;
+    max-width: 500px;
+    margin: 55px auto 10px;
+    display: block;
+  }
+
+  .rgtText p {
+    text-align: center;
+    padding: 0 30px;
+  }
+
+  .rgtImg::after {
+    left: 50%;
+    bottom: -25px;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 90%;
+  }
+}
+
+@media only screen and (max-width: 700.98px) {
+  .americasFiltrationCompany {
+    padding: 60px 0px 30px 0px;
+    background: #00b5e2;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .americasFiltrationCompany .lftImg {
+    display: none;
+  }
+}

@@ -1,0 +1,163 @@
+/* Contact Form Styles */
+.contactFormSection {
+  position: relative;
+  width: 100%;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+  padding: 60px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.formContainer {
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+}
+
+.contentBox {
+  display: flex;
+  flex-direction: column;
+  flex: 0.5;
+}
+
+.contentBox8 h2 {
+  font-size: 50px;
+  color: #01476c;
+  margin: 0 0 20px 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contentBox8 p {
+  max-width: 300px;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.contentBox9 {
+  padding-top: 30px;
+}
+
+.contentBox9 h6 {
+  font-size: 18px;
+  color: #01476c;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.contentBox9 a {
+  display: block;
+  margin-bottom: 30px;
+  color: #01476c;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.contentBox9 a:hover {
+  text-decoration: underline;
+}
+
+.contentBox9 p {
+  padding-top: 30px;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.contentBox10 p {
+  font-size: 18px;
+  color: #01476c;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.socialLinks a {
+  text-decoration: none;
+  color: #01476c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.socialLinks a:hover {
+  background-color: #01476c;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.socialLinks a i {
+  font-size: 26px;
+  margin: 5px;
+}
+
+.formBox {
+  flex: 1;
+  min-height: 400px;
+}
+
+#hubspot-form-container {
+  width: 100%;
+  min-height: 400px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .formContainer {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .contentBox8 h2 {
+    font-size: 28px;
+  }
+  
+  .contentBox8 p {
+    max-width: 100%;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .section {
+    padding: 40px 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .contentBox8 h2 {
+    font-size: 24px;
+  }
+  
+  .contentBox9 a {
+    margin-top: -30px;
+    margin-bottom: 20px;
+  }
+  
+  .socialLinks {
+    justify-content: center;
+  }
+}

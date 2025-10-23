@@ -1,0 +1,82 @@
+/* Science Section Styles */
+.richTextSection {
+  position: relative;
+  width: 100%;
+  background: #5690c1;
+  color: #fff;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 250px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.maxWidthTextOverlay {
+  max-width: 100%;
+}
+
+.sectionHeading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+  color: #fff;
+}
+
+.containedHeading {
+  display: inline-block;
+}
+
+.sectionContent {
+  max-width: 100%;
+  margin: 0 auto 32px auto;
+}
+
+.sectionContent p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.buttonContainer {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button {
+  background: #f9b140;
+  border: 2px solid #f9b140;
+  color: #fff;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.button:hover {
+  background: #e6a03a;
+  border-color: #e6a03a;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+  
+  .sectionHeading {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,101 @@
+/* Certifications Grid Section Styles */
+.certificationsGrid {
+    padding: 60px 0;
+}
+
+.sectionHeader {
+    margin-bottom: 40px;
+}
+
+.sectionHeader h2 {
+    font-family: Oswald, sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 42px;
+    color: #2A2B2A;
+}
+
+.certificationsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.certificationItem {
+    margin-bottom: 20px;
+}
+
+.certificationCard {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificationCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.certificationMedia {
+    padding: 20px;
+}
+
+.certificationMedia img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.certificationInfo {
+    padding: 0 20px 20px;
+}
+
+/* Multi-column responsive styles */
+@media (min-width: 600px) {
+    .multi-column {
+        width: calc(50% - var(--column-gap));
+    }
+}
+
+@media (min-width: 769px) {
+    .multi-column {
+        width: calc((100% / 3) - var(--column-gap));
+    }
+}
+
+@media (min-width: 1024px) {
+    .multi-column {
+        width: calc(25% - var(--column-gap));
+    }
+}
+
+/* Animation delays for staggered effect */
+.certificationItem:nth-child(1) { animation-delay: 0.07s; }
+.certificationItem:nth-child(2) { animation-delay: 0.14s; }
+.certificationItem:nth-child(3) { animation-delay: 0.21s; }
+.certificationItem:nth-child(4) { animation-delay: 0.28s; }
+.certificationItem:nth-child(5) { animation-delay: 0.35s; }
+.certificationItem:nth-child(6) { animation-delay: 0.42s; }
+.certificationItem:nth-child(7) { animation-delay: 0.49s; }
+.certificationItem:nth-child(8) { animation-delay: 0.56s; }
+.certificationItem:nth-child(9) { animation-delay: 0.63s; }
+.certificationItem:nth-child(10) { animation-delay: 0.7s; }
+.certificationItem:nth-child(11) { animation-delay: 0.77s; }
+.certificationItem:nth-child(12) { animation-delay: 0.84s; }
+
+@media (min-width: 600px) {
+  #template--25503188386080__multi_column_aYCJWC .multi-column {
+    width: calc(50% - var(--column-gap));
+  }
+}
+@media (min-width: 769px) {
+  #template--25503188386080__multi_column_aYCJWC .multi-column {
+    width: calc((100% / 3) - var(--column-gap));
+  }
+}
+@media (min-width: 1024px) {
+  #template--25503188386080__multi_column_aYCJWC .multi-column {
+    width: calc(25% - var(--column-gap));
+  }
+}

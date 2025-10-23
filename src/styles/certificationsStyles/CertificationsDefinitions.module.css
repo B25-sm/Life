@@ -1,0 +1,77 @@
+/* Certifications Definitions Section Styles */
+.definitionsSection {
+    padding: 60px 0;
+}
+
+.maxWidthLarge {
+    max-width: 100%;
+}
+
+.definitionsTitle {
+    font-family: Oswald, sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 46px;
+    color: #2A2B2A;
+    margin-bottom: 20px;
+}
+
+.definitionsContent ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.definitionsContent li {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #3D3D3D;
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.definitionsContent li::before {
+    content: "•";
+    color: #21B7D3;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.definitionsContent li strong {
+    font-weight: 600;
+    color: #2A2B2A;
+}
+
+.definitionsContent p {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #3D3D3D;
+    margin: 0;
+}
+
+@media (max-width: 1199.98px) {
+    .definitionsTitle {
+        font-size: 32px;
+        line-height: 42px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .definitionsTitle {
+        font-size: 28px;
+        line-height: 38px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .definitionsTitle {
+        font-size: 24px;
+        line-height: 34px;
+    }
+}

@@ -1,0 +1,41 @@
+/* Dealer Header Styles */
+.richTextSection {
+  position: relative;
+  width: 100%;
+}
+
+.container {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 40px 0;
+}
+
+.maxWidthTextOverlay {
+  max-width: 100%;
+}
+
+.sectionHeading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  text-align: center;
+}
+
+.containedHeading {
+  display: inline-block;
+}
+
+@media (max-width: 768px) {
+  .sectionHeading {
+    font-size: 2rem;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+}

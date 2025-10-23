@@ -1,0 +1,83 @@
+/* MainSection.module.css */
+
+.shopifySection {
+    /* No specific styles in original, so this is for the section if needed */
+  }
+  
+  .section {
+    position: relative;
+    width: 100%;  /* Assuming full-width based on original class */
+  }
+  
+  .container {
+    /* No specific styles in original, add if needed */
+    padding: 20px 150px; /* Example padding */
+  }
+  
+  .hbForm05 {
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+  }
+  
+  .hbFormContentbox {
+    display: flex;
+    flex-direction: column;
+    flex: 0.5;
+  }
+  
+  .hbFormContentbox1 h1 {
+    font-size: 50px;
+    color: #01476c;
+  }
+  
+  .hbFormContentbox1 p {
+    max-width: 300px;
+  }
+  
+  .hbFormContentbox2 h6 {
+    font-size: 18px;
+    color: #01476c;
+  }
+  
+  .hbFormContentbox2 a {
+    margin-top: -50px;
+    margin-bottom: 30px;
+  }
+  
+  .hbFormContentbox2 p {
+    padding-top: 30px;
+  }
+  
+  .hbFormContentbox3 p {
+    font-size: 18px;
+    color: #01476c;
+  }
+  
+  .hbFormContentbox3 a {
+    text-decoration: none;
+    color: #01476c;
+  }
+  
+  .hbFormContentbox3 a i {
+    font-size: 26px;
+    margin: 5px;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .hbForm05 {
+      flex-direction: column;
+    }
+  
+    .hbFormContentbox1 h1 {
+      font-size: 28px;
+    }
+  
+    .hbFormContentbox1 p {
+      max-width: 100%;
+    }
+  }
+  
+  .hbFormFormbox {
+    flex: 1;
+  }

@@ -1,0 +1,270 @@
+/* Product Reviews Styles - Original CSS from HTML */
+.productReviews {
+  padding: 3rem 0;
+  background: #f8f9fa;
+}
+
+/* Judge.me Widget Styles */
+.jdgmWidget {
+  font-family: inherit;
+}
+
+.jdgmRevWidg {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.jdgmRevWidgHeader {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.jdgmRevWidgTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.jdgmRevWidgSummary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.jdgmRevWidgSummaryStars {
+  display: flex;
+  gap: 0.125rem;
+}
+
+.jdgmStar {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  background: #ddd;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.jdgmStar.jdgmOn {
+  background: #ffc107;
+}
+
+.jdgmStar.jdgmOff {
+  background: #ddd;
+}
+
+.jdgmRevWidgSummaryText {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.jdgmHistogram {
+  display: none;
+}
+
+.jdgmHistogram.jdgmTempHidden {
+  display: none;
+}
+
+.jdgmRevWidgReviews {
+  margin-bottom: 2rem;
+}
+
+.jdgmRev {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.jdgmRev:last-child {
+  border-bottom: none;
+}
+
+.jdgmRevHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.jdgmRevIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.jdgmRevRating {
+  display: flex;
+  gap: 0.125rem;
+}
+
+.jdgmRevTimestamp {
+  font-size: 0.75rem;
+  color: #666;
+  margin-left: auto;
+}
+
+.jdgmRevBr {
+  width: 100%;
+  height: 0;
+  margin: 0.5rem 0;
+}
+
+.jdgmRevAuthor {
+  font-weight: 600;
+  color: #333;
+}
+
+.jdgmRevLocation {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.jdgmRevContent {
+  margin-left: 2.5rem;
+}
+
+.jdgmRevTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 0.5rem 0;
+  display: block;
+}
+
+.jdgmRevBody {
+  margin-bottom: 1rem;
+}
+
+.jdgmRevBody p {
+  margin: 0;
+  line-height: 1.5;
+  color: #555;
+}
+
+.jdgmRevPics {
+  margin-bottom: 1rem;
+}
+
+.jdgmRevPicLink {
+  display: inline-block;
+  margin-right: 0.5rem;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.jdgmRevPicImg {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.jdgmPaginate {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.jdgmPaginatePage {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.jdgmPaginatePage:hover {
+  background: #f8f9fa;
+  border-color: #007bff;
+}
+
+.jdgmPaginatePage.jdgmCurt {
+  background: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+.jdgmPaginateNextPage,
+.jdgmPaginateLastPage {
+  font-size: 0.75rem;
+}
+
+.jdgmRevWidgPaginateSpinnerWrapper {
+  display: none;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.jdgmSpinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .productReviews {
+    padding: 2rem 0;
+  }
+  
+  .jdgmRevWidg {
+    padding: 1rem;
+  }
+  
+  .jdgmRevHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .jdgmRevTimestamp {
+    margin-left: 0;
+  }
+  
+  .jdgmRevContent {
+    margin-left: 0;
+  }
+  
+  .jdgmPaginate {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  
+  .jdgmPaginatePage {
+    width: 28px;
+    height: 28px;
+    font-size: 0.75rem;
+  }
+}
+
+/* Global utility classes moved to globals.css */

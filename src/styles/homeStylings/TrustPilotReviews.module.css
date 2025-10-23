@@ -1,0 +1,159 @@
+/* Trust Pilot Reviews Section */
+.trustPilotReviews {
+  padding: 100px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.cmnTitle h2 {
+  color: black;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.swiperContainer {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.reviewCard {
+  margin: 15px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 20px 24px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.reviewHeader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 16px;
+  gap: 25px;
+  margin-bottom: 10px;
+}
+
+.reviewerInfo strong {
+  display: block;
+  font-weight: 700;
+  color: #111;
+}
+
+.reviewerInfo small {
+  color: #777;
+}
+
+.reviewDate {
+  font-size: 14px;
+  color: #666;
+}
+
+.reviewRating {
+  margin-bottom: 10px;
+}
+
+.reviewRating img {
+  width: 18px;
+  height: 18px;
+  margin-right: 2px;
+}
+
+.reviewTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin: 13px 0 3px;
+}
+
+.reviewBody {
+  font-size: 16px;
+  line-height: 23px;
+  margin-bottom: 10px;
+  color: #444;
+  flex-grow: 1;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1300.98px) {
+  .trustPilotReviews {
+    padding: 70px 0;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .trustPilotReviews {
+    padding: 60px 0 40px;
+  }
+
+  .cmnTitle h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #000;
+  }
+
+  .reviewCard {
+    margin: 10px 15px 25px;
+    padding: 20px 24px;
+  }
+
+  .reviewHeader {
+    margin-bottom: 16px;
+    font-size: 16px;
+    color: #333;
+  }
+
+  .reviewHeader .reviewerInfo strong {
+    font-weight: 700;
+    display: block;
+    color: #111;
+  }
+
+  .reviewHeader .reviewerInfo small {
+    color: #777;
+  }
+
+  .reviewHeader .reviewDate {
+    font-size: 15px;
+    color: #666;
+  }
+
+  .reviewRating img {
+    width: 18px;
+    height: 18px;
+    margin-right: 2px;
+  }
+
+  .reviewTitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 10px;
+  }
+
+  .reviewBody {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .trustPilotReviews {
+    padding: 55px 0;
+  }
+}

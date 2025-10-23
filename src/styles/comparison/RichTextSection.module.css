@@ -1,0 +1,35 @@
+.shopifySectionRichText {
+    /* Add any specific styles if needed */
+  }
+  
+  .section {
+    position: relative;
+    width: 100%;
+  }
+  
+  .container {
+    max-width: 1260px;
+    margin: 0 auto;
+  }
+  
+  .maxWTextOverlay {
+    max-width: 100%;
+  }
+  
+  .sectionBlock {
+    margin: 0 auto;
+  }
+  
+  .readingWidthInline {
+    max-width: 100%;
+  }
+  
+  .enlargeText h1 {
+    font-size: 30px;
+  }
+  
+  @media (max-width: 480px) {
+    .enlargeText h1 {
+      font-size: 24px;
+    }
+  }

@@ -1,0 +1,93 @@
+/* Dealer Images Styles */
+.multiColumnSection {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.imageGrid {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.multiColumn {
+  flex-grow: 1;
+  width: 100%;
+  max-width: none;
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardMedia {
+  position: relative;
+  width: 100%;
+  padding-top: 56.49717514124294%;
+}
+
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  align-items: flex-start;
+  padding-top: 24px;
+}
+
+/* Responsive Design */
+@media (min-width: 769px) {
+  .multiColumn {
+    width: calc(50% - var(--column-gap, 24px));
+  }
+}
+
+@media (min-width: 1024px) {
+  .multiColumn {
+    width: calc((100% / 3) - var(--column-gap, 24px));
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+  
+  .imageGrid {
+    gap: 12px;
+  }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

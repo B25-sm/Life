@@ -1,0 +1,120 @@
+.best-sellers {
+  background: #EDF1F1;
+  padding: 60px 0 40px;
+}
+
+.cmn-title-h2 {
+  font-size: 50px;
+  color: black;
+}
+
+.best-sellers-row {
+    display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.best-sellers-row > * {
+  margin-bottom: 40px;
+  padding: 0 15px !important;
+}
+
+.card{
+    min-width: 400px;
+    width: auto;
+}
+
+.sl-img {
+  max-width: 270px;
+  margin: 0 auto -75px;
+  position: relative;
+}
+
+.sl-img img {
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid #00B5E2;
+}
+
+.sl-text {
+  background: white;
+  border-radius: 20px;
+  padding: 90px 20px 30px;
+}
+
+.sl-text-h4 {
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 34px;
+  vertical-align: middle;
+  color: #3B3B3B;
+  margin-bottom: 15px;
+}
+
+.sl-text-p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #3D3D3D;
+  margin-bottom: 15px;
+}
+
+.sl-text-h6 {
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #3D3D3D;
+  margin-bottom: 15px;
+}
+
+.sell-btn {
+  padding-top: 15px;
+}
+
+.sell-btn-a {
+  font-family: Oswald;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  vertical-align: middle;
+  color: black;
+  text-align: center;
+  position: relative;
+  background: white;
+  text-decoration: none;
+  display: inline-block;
+  padding: 15px 42px 19px;
+  border-radius: 110px;
+  transition: all 0.3s ease-in-out;
+}
+
+.sell-btn-a:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+  border-radius: 110px;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.sell-btn-a:hover {
+  background: #00B0A7;
+  color: white;
+}
+
+@media only screen and (max-width: 575.98px) {
+  .sl-text {
+    height: auto !important;
+  }
+
+  .sell-btn-a {
+    padding: 10px 35px 13px;
+  }
+}

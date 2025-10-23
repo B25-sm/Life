@@ -1,0 +1,197 @@
+/* Rich Text Section Styles */
+.richTextSection {
+  margin-bottom: 2rem;
+}
+
+.section {
+  background: transparent;
+}
+
+.container {
+  max-width: var(--page-width, 1200px);
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.maxWidthTextLarge {
+  max-width: 100%;
+}
+
+.sectionHeading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.containedHeading {
+  display: inline-block;
+  color: #333;
+}
+
+.sectionContent {
+  margin-top: 1rem;
+}
+
+.description {
+  margin: 1rem 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Media with Text Section Styles */
+.mediaWithTextSection {
+  margin-top: -100px;
+}
+
+.mediaWithText {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 0;
+}
+
+.mediaWithTextMedia {
+  flex: 0 0 41%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.media {
+  width: 100%;
+  position: relative;
+  padding-top: 73.04147465437788%;
+}
+
+.image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+
+.mediaWithTextText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-inline-end: auto;
+}
+
+.textContent {
+  text-align: left;
+}
+
+.specList {
+  margin-bottom: 2rem;
+}
+
+.specItem {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.specLink {
+  color: #333;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.specLink:hover {
+  text-decoration: underline;
+}
+
+.underlined {
+  text-decoration: underline;
+}
+
+.fileType {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.buttonSection {
+  margin-top: 1.5rem;
+}
+
+.primaryButton {
+  display: inline-block;
+  background: #ff8144;
+  color: white;
+  padding: 12px 24px;
+  border: 2px solid #ff8144;
+  border-radius: 0;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.primaryButton:hover {
+  background: #e6733d;
+  border-color: #e6733d;
+  color: white;
+  text-decoration: none;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .container {
+    text-align: center;
+  }
+  
+  .mediaWithText {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .mediaWithTextMedia {
+    flex: none;
+    width: 100%;
+  }
+  
+  .mediaWithTextText {
+    flex: none;
+    width: 100%;
+  }
+  
+  .textContent {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sectionHeading {
+    font-size: 1.5rem;
+  }
+  
+  .mediaWithText {
+    gap: 1rem;
+  }
+  
+  .specItem {
+    margin-bottom: 0.75rem;
+  }
+  
+  .primaryButton {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .media {
+    padding-top: 60%;
+  }
+}

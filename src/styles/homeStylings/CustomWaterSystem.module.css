@@ -1,0 +1,105 @@
+.custom-water-system {
+  padding: 90px 0 80px;
+}
+
+.custom-water-system-row {
+    display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.custom-water-system-row > * {
+  padding: 0 15px !important;
+  margin-bottom: 20px;
+}
+
+.cmn_title{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.cmn-title-h2 {
+    max-width: 500px;
+    font-size: 45px;
+  color: black;
+}
+
+.cstm-bx {
+  padding: 20px 30px 20px 20px;
+  border: 1px solid #00B5E2;
+  border-radius: 20px;
+  min-width: 350px;
+  width: auto;
+  height: 100%;
+}
+
+.cstm-bx-title {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cstm-bx-title-em {
+  display: block;
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 110px;
+  line-height: 100%;
+  font-style: normal;
+  text-align: right;
+  vertical-align: middle;
+  color: #00B0A726;
+}
+
+.cstm-bx-h3 {
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 36px;
+  vertical-align: middle;
+  margin-bottom: 15px;
+  color: #3B3B3B;
+}
+
+.cstm-bx-p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 20px;
+  color: #3D3D3D;
+}
+
+@media only screen and (max-width: 1199.98px) {
+  .cstm-bx-title-em {
+    font-size: 85px;
+  }
+
+  .cstm-bx-icn {
+    max-width: 120px;
+  }
+
+  .cstm-bx-h3 {
+    font-size: 22px;
+    line-height: 30px;
+    margin-bottom: 10px;
+  }
+}
+
+@media only screen and (max-width: 991.98px) {
+  .cstm-bx-title-em {
+    font-size: 70px;
+  }
+
+  .cstm-bx-icn {
+    max-width: 100px;
+  }
+}
+
+@media only screen and (max-width: 840.98px) {
+  .custom-water-system {
+    padding: 65px 0 55px;
+  }
+}

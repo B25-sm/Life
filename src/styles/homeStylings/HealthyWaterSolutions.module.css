@@ -1,0 +1,169 @@
+/* Healthy Water Solutions Section */
+.healthyWaterSolutions {
+  padding-bottom: 100px;
+}
+
+.newLifeHealthyWaterSolutionSec .cmnTitle h2 {
+  color: black;
+  margin-bottom: 15px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.newLifeHealthyWaterSolutionSec .cmnTitle p {
+  max-width: 945px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #3D3D3D;
+  margin-bottom: 15px;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.newLifeHealthyWaterSolutionHolder {
+  position: relative;
+  padding-top: 35px;
+}
+
+.newLifeHealthyWaterSolutionCustomRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.newLifeHealthyOverlayimg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  top: 0;
+  text-align: center;
+  z-index: -1;
+}
+
+.newLifeHealthyOverlayimg img {
+  max-width: 100%;
+  height: auto;
+}
+
+.newLifeHealthyWaterSolutionEachItem {
+  min-height: 109px;
+  border-radius: 20px;
+  border-width: 2px;
+  border: 2px solid #00B5E2;
+  box-shadow: 0px 4px 50px 0px #6A808940;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px;
+  width: 395px;
+}
+
+.newLifeHealthyWaterSolutionItem  .newLifeHealthyWaterSolutionEachItem {
+  margin-top: 45px;
+}
+
+.itemLeft {
+  min-width: 66px;
+  height: 66px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #00B5E2 0%, #00B0A7 100%);
+  box-shadow: -4px 4px 20px 0px #282B2C33;
+}
+
+.itemRight h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 30px;
+  margin-bottom: 0;
+  color: #000000;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 1199.98px) {
+  .itemRight h3 {
+    font-size: 22px;
+  }
+}
+
+@media only screen and (max-width: 900.98px) {
+  .newLifeHealthyWaterSolutionEachItem {
+    width: 350px;
+  }
+
+  .newLifeHealthyWaterSolutionCustomRow {
+    justify-content: center;
+    gap: 45px;
+  }
+}
+
+@media only screen and (max-width: 767.98px) {
+  .newLifeHealthyWaterSolutionItem {
+    width: 100%;
+  }
+
+  .newLifeHealthyWaterSolutionCustomRow {
+    flex-wrap: wrap;
+  }
+
+  .newLifeHealthyWaterSolutionEachItem {
+    margin: 0 auto;
+  }
+
+  .newLifeHealthyWaterSolutionEachItem  .newLifeHealthyWaterSolutionEachItem {
+    margin-top: 20px;
+  }
+
+  .newLifeHealthyWaterSolutionCustomRow {
+    gap: 20px;
+  }
+
+  .newLifeHealthyWaterSolutionEachItem {
+    width: 500px;
+  }
+
+  .newLifeHealthyOverlayimg {
+    position: relative;
+    left: auto;
+    right: auto;
+    margin: 0 auto;
+    z-index: 1;
+    max-width: 500px;
+    margin-bottom: 30px;
+  }
+
+  .healthyWaterSolutions {
+    padding-bottom: 65px;
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  .newLifeHealthyWaterSolutionEachItem {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .itemRight h3 {
+    font-size: 20px;
+  }
+}

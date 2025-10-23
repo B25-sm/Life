@@ -1,0 +1,185 @@
+/* Rich Text Section Styles - extracted from original */
+.richTextSection {
+  margin-bottom: 0;
+}
+
+.section {
+  background: transparent;
+}
+
+.container {
+  max-width: var(--page-width, 1200px);
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.maxWidthTextLarge {
+  max-width: 100%;
+}
+
+.sectionHeading {
+    color: #333;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.containedHeading {
+  display: inline-block;
+  color: #333;
+}
+
+.sectionContent {
+  margin-top: 1rem;
+}
+
+.description {
+  margin: 1rem 0;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Multi-column Section Styles - extracted from original */
+.multiColumnSection {
+  margin-top: 0;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.sectionHeader .sectionHeading {
+  font-size: 1.5rem;
+  margin: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.carouselContainer {
+  position: relative;
+}
+
+.slider {
+  overflow: hidden;
+}
+
+.sliderGrid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.multiColumn {
+  flex: 1;
+  width: 100%;
+  max-width: none;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+  padding-top: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.cardContent {
+  flex: 1;
+}
+
+.manualList {
+  margin-bottom: 1.5rem;
+}
+
+.manualItem {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.manualLink {
+    color: #333;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.manualLink:hover {
+  text-decoration: underline;
+}
+
+.underlined {
+  text-decoration: underline;
+}
+
+.fileType {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.subCategory {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.subCategoryTitle {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+/* Responsive Design - extracted from original */
+@media screen and (min-width: 768px) {
+  .sliderGrid {
+    grid-auto-columns: calc(50% - 0.75rem);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .sliderGrid {
+    grid-auto-columns: calc(33.333% - 1rem);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .sliderGrid {
+    grid-auto-flow: row;
+    grid-auto-columns: 1fr;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  .sectionHeading {
+    font-size: 1.5rem;
+  }
+}

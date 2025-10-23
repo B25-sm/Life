@@ -1,0 +1,194 @@
+/* Benefits List Styles */
+.benefitsListSection {
+  position: relative;
+  width: 100%;
+  background: #000;
+  color: #fff;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+  padding: 50px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.benefitsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: left;
+}
+
+.benefitItem {
+  flex: 1;
+  min-width: 250px;
+  max-width: 70%;
+  text-align: left;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.sectionHeading {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.benefitIcon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.benefitContent {
+  width: 100%;
+}
+
+.benefitTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: #fff;
+  line-height: 1.3;
+}
+
+.benefitDescription {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #fff;
+  margin: 0 0 20px 0;
+}
+
+.readMoreButton {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.readMoreButton:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* Popup Styles */
+.popupOverlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popupOverlay.active {
+  display: flex;
+}
+
+.popupContent {
+  background: #fff;
+  padding: 40px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  border-radius: 10px;
+  position: relative;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.popupContent h2 {
+  font-size: 24px;
+  margin: 0 0 20px 0;
+  color: #333;
+  font-weight: 700;
+}
+
+.popupDescription {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.popupDescription p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+  margin: 0;
+}
+
+.popupClose {
+  background: #dc3545;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.popupClose:hover {
+  background: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .benefitsGrid {
+    justify-content: center;
+  }
+  
+  .benefitItem {
+    max-width: 90%;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .benefitTitle {
+    font-size: 20px;
+  }
+  
+  .benefitDescription {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .benefitsGrid {
+    justify-content: center;
+  }
+  
+  .benefitItem {
+    max-width: 90%;
+  }
+  
+  .benefitIcon {
+    font-size: 40px;
+  }
+  
+  .popupContent {
+    padding: 30px 20px;
+    width: 95%;
+  }
+  
+  .popupContent h2 {
+    font-size: 20px;
+  }
+}

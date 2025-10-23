@@ -1,0 +1,21 @@
+.topCertifications {
+    padding: 100px 0;
+}
+
+.topCertifications :global(.cmn_title h2) {
+    color: black;
+}
+
+.certificationImg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+}
+
+@media only screen and (max-width: 767.98px) {
+    .topCertifications {
+        padding: 60px 0;
+    }
+}

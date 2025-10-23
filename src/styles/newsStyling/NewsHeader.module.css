@@ -1,0 +1,85 @@
+/* Reviews Header Styles */
+.richTextSection {
+    position: relative;
+    width: 100%;
+    background: transparent;
+    padding: 60px 0;
+  }
+  
+  .section {
+    position: relative;
+    width: 100%;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: flex-start;
+    text-align: left;
+  }
+  
+  .maxWidthTextLarge {
+    max-width: 100%;
+  }
+  
+  .sectionHeading {
+    font-family: 'Oswald', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+    color: #000;
+    line-height: 1.2;
+  }
+  
+  .containedHeading {
+    display: inline-block;
+  }
+  
+  .sectionBlock {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  .sectionBlock p {
+    margin: 0;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .container {
+      padding: 0 16px;
+      text-align: center;
+    }
+    
+    .sectionHeading {
+      font-size: 28px;
+    }
+    
+    .sectionBlock {
+      font-size: 14px;
+    }
+  }
+
+  .sectionBlock h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  @media (max-width: 480px) {
+    .richTextSection {
+      padding: 40px 0;
+    }
+    
+    .sectionHeading {
+      font-size: 24px;
+    }
+    
+    .sectionBlock {
+      font-size: 13px;
+    }
+  }

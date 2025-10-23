@@ -1,0 +1,137 @@
+/* Payment Methods Styles */
+.paymentMethodsSection {
+  position: relative;
+  width: 100%;
+  background: #fff;
+  padding: 60px 0;
+}
+
+.section {
+  position: relative;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.sectionHeading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.paymentGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.paymentItem {
+  width: 100%;
+  padding: 0 10px;
+}
+
+.card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cardMedia {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  transform: scale(0.65);
+  margin-bottom: 20px;
+}
+
+.paymentImage {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.cardInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* Navigation removed - using grid layout instead */
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .paymentGrid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .paymentGrid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+  
+  .card {
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .paymentGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0 16px;
+  }
+  
+  .card {
+    padding: 20px 15px;
+  }
+  
+  .cardTitle {
+    font-size: 1rem;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+}
