@@ -102,7 +102,7 @@ const SearchHeader = () => {
     if (!isSearchFocused) {
       typeWriter();
     }
-  }, [isSearchFocused]);
+  }, [isSearchFocused, placeholderTexts]);
 
   // Handle search input change
   const handleSearchChange = (e) => {
@@ -224,11 +224,11 @@ const SearchHeader = () => {
               ref={searchInputRef}
               role="combobox" 
               autoComplete="off" 
-              ariaAutoComplete="list" 
-              ariaControls="predictive-search-results" 
-              ariaOwns="predictive-search-results" 
-              ariaHaspopup="listbox" 
-              ariaExpanded={searchResults.length > 0}
+              aria-autocomplete="list" 
+              aria-controls="predictive-search-results" 
+              aria-owns="predictive-search-results"
+              aria-expanded={searchResults.length > 0} 
+              aria-haspopup="listbox"
               spellCheck="false"
             />
 
@@ -239,15 +239,15 @@ const SearchHeader = () => {
                 <button 
                   className="custom-select__btn input items-center" 
                   type="button" 
-                  ariaExpanded={isProductTypeOpen}
-                  ariaHaspopup="listbox" 
+                  aria-expanded={isProductTypeOpen}
+                  aria-haspopup="listbox" 
                   id="product_types-button"
                   onClick={() => setIsProductTypeOpen(!isProductTypeOpen)}
                 >
                   <span className="text-start">
                     {productTypes.find(type => type.value === selectedProductType)?.label || 'All'}
                   </span>
-                  <svg width="20" height="20" viewBox="0 0 24 24" className="icon" role="presentation" focusable="false" ariaHidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" className="icon" role="presentation" focusable="false" aria-hidden="true">
                     <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                   </svg>
                 </button>
@@ -255,7 +255,7 @@ const SearchHeader = () => {
                   className={`custom-select__listbox absolute ${isProductTypeOpen ? 'visible' : 'invisible'}`}
                   role="listbox" 
                   tabIndex="-1" 
-                  ariaHidden={!isProductTypeOpen}
+                  aria-hidden={!isProductTypeOpen}
                   hidden={!isProductTypeOpen}
                 >
                   {productTypes.map((type, index) => (
@@ -264,8 +264,9 @@ const SearchHeader = () => {
                       className={`custom-select__option flex items-center js-option ${selectedProductType === type.value ? 'selected' : ''}`}
                       id={`product_types-opt-${index}`}
                       role="option" 
-                      dataValue={type.value}
+                      data-value={type.value}
                       onClick={() => handleProductTypeChange(type.value)}
+                      aria-selected={selectedProductType === type.value}
                     >
                       <span className="pointer-events-none">{type.label}</span>
                     </li>
@@ -288,7 +289,7 @@ const SearchHeader = () => {
                 }}
               >
                 <span className="visually-hidden">Reset</span>
-                <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" fill="none" fillRule="evenodd" strokeLinejoin="round" ariaHidden="true" focusable="false" role="presentation" className="icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" fill="none" fillRule="evenodd" strokeLinejoin="round" aria-hidden="true" focusable="false" role="presentation" className="icon">
                   <path d="M5 19 19 5M5 5l14 14"/>
                 </svg>
               </button>
@@ -307,7 +308,7 @@ const SearchHeader = () => {
                   width="24" 
                   height="24" 
                   viewBox="0 0 24 24" 
-                  ariaHidden="true" 
+                  aria-hidden="true" 
                   focusable="false" 
                   role="presentation" 
                   className="icon"
@@ -369,7 +370,7 @@ const SearchHeader = () => {
             )}
           </div>
           
-          <span className="js-search-status visually-hidden" role="status" ariaHidden="true"></span>
+          <span className="js-search-status visually-hidden" role="status" aria-hidden="true"></span>
         </form>
         
         {/* Search Overlay */}

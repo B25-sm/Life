@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 
 const RegisterSection = () => {
   return (
@@ -75,7 +76,7 @@ const RegisterSection = () => {
           
           <p className="mt-8 mb-0 text-center">
             Already have an account?{' '}
-            <a className="link" href="/account/login">Log in here</a>
+            <Link className="link" href="/account/login">Log in here</Link>
           </p>
         </form>
       </div>

@@ -134,7 +134,7 @@ const VideoComparisonSection = () => {
                 </h1>
                 <div className="section__block reading-width rte" style={{minWidth:'450px',fontSize:'15px'}}>
                   <p>
-                    What's the difference between LIFE Ionizers and Enagic Kangen? The benefits are the same, but that's where the similarities stop. For one thing, the Kangen machine is about twice as expensive as our seven LIFE M-7, our comparable machine. The Kangen machine doesn't filter out as many toxins from your water that a LIFE ionizer does. The Kangen machine can't reach the same high acid fighting pH, and age-fighting antioxidant power levels a LIFE Ionizer can, nor does Enagic Kangen guarantee that you'll get the most antioxidant benefit possible in every glass of perfectly pH balanced. alkaline water you drink. How come LIFE can guarantee these things and Enagic can't?
+                    What&apos;s the difference between LIFE Ionizers and Enagic Kangen? The benefits are the same, but that&apos;s where the similarities stop. For one thing, the Kangen machine is about twice as expensive as our seven LIFE M-7, our comparable machine. The Kangen machine doesn&apos;t filter out as many toxins from your water that a LIFE ionizer does. The Kangen machine can&apos;t reach the same high acid fighting pH, and age-fighting antioxidant power levels a LIFE Ionizer can, nor does Enagic Kangen guarantee that you&apos;ll get the most antioxidant benefit possible in every glass of perfectly pH balanced. alkaline water you drink. How come LIFE can guarantee these things and Enagic can&apos;t?
                   </p>
                 </div>
               </div>

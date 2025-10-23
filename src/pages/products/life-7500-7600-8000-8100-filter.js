@@ -9,7 +9,7 @@ import ProductFeatures from '@/components/ProductComponents/ProductFeatures';
 import WhyChooseFilters from '@/components/ProductComponents/WhyChooseFilters';
 import { useEffect } from 'react';
 
-const life_7500_7600_8000_8100Filter = () => {
+const Life7500760080008100Filter = () => {
 // Extracted product data for Life 7500/7600/8000/8100 Filter #2
 
 const Product = {
@@ -259,4 +259,4 @@ const Product = {
     );
 }
 
-export default life_7500_7600_8000_8100Filter
+export default Life7500760080008100Filter

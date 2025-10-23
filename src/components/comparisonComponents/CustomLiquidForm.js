@@ -41,7 +41,7 @@ const CustomLiquidForm = () => {
             <div className={styles.hbFormContent01}>
               <div className={styles.hbForm01Box}>
                 <img src="https://cdn.shopify.com/s/files/1/0792/4026/6016/files/SideArrow.webp?v=1742055549" alt="side arrow" />
-                <h2>The only water ionizer consumer's guide you'll ever need.</h2>
+                <h2>The only water ionizer consumer&apos;s guide you&apos;ll ever need.</h2>
               </div>
               <div className={styles.hbForm01Box1}>
                 <img src="https://cdn.shopify.com/s/files/1/0792/4026/6016/files/Why-Choose-Life-with-actions.webp?v=1742055550" alt="why choose life with actions" />

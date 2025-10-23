@@ -9,7 +9,7 @@ import ProductFeatures from '@/components/ProductComponents/ProductFeatures';
 import WhyChooseFilters from '@/components/ProductComponents/WhyChooseFilters';
 import { useEffect } from 'react';
 
-const life_7500_8100CitricAcidicCleanerSystem = () => {
+const Life75008100CitricAcidicCleanerSystem = () => {
 
     const Product = {
         // Basic product information
@@ -260,4 +260,4 @@ const life_7500_8100CitricAcidicCleanerSystem = () => {
 
 }
 
-export default life_7500_8100CitricAcidicCleanerSystem
+export default Life75008100CitricAcidicCleanerSystem

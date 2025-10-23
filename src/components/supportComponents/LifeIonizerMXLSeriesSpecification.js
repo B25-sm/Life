@@ -61,7 +61,7 @@ const LifeIonizerMXLSeries = () => {
               </h2>
               <div className={styles.sectionContent}>
                 <p className={styles.description}>
-                  If you need specifics, we have them. In each spec sheet you'll find a detailed breakdown of measurements, technologies, and more.
+                  If you need specifics, we have them. In each spec sheet you&apos;ll find a detailed breakdown of measurements, technologies, and more.
                 </p>
               </div>
             </div>

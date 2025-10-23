@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export default function HeroSection() {
   const [isVideoPlaying, setIsVideoPlaying] = useState(false)
@@ -47,7 +48,7 @@ export default function HeroSection() {
           Life Ionizers™
         </h1>
         <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto">
-          Since 1996, we've provided the highest quality hydrogen water ionizers, 
+          Since 1996, we&apos;ve provided the highest quality hydrogen water ionizers, 
           full of antioxidants to transform your health.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">

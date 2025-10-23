@@ -98,7 +98,7 @@ export default function SeparationOfIons() {
               <div className={styles.cmnTitle}>
                 <h2>The Separation of Ions What Sets it Apart</h2>
                 <p>
-                  Hydrogen-rich water is the future of hydration and vitality. Backed by growing scientific studies on molecular hydrogen's powerful antioxidant benefits, Life Ionizers provides superior water for health, energy, and cognitive focus. Plus, you get naturally-generated acidic water for household sterilization and beauty—all built on 29 years of trusted innovation.
+                  Hydrogen-rich water is the future of hydration and vitality. Backed by growing scientific studies on molecular hydrogen&apos;s powerful antioxidant benefits, Life Ionizers provides superior water for health, energy, and cognitive focus. Plus, you get naturally-generated acidic water for household sterilization and beauty—all built on 29 years of trusted innovation.
                 </p>
               </div>
               <div className={styles.counterSec}>

@@ -9,7 +9,7 @@ import ProductFeatures from '@/components/ProductComponents/ProductFeatures';
 import WhyChooseFilters from '@/components/ProductComponents/WhyChooseFilters';
 import { useEffect } from 'react';
 
-const lifeMxlInternalReplacementFilter = () => {
+const LifeMxlInternalReplacementFilter = () => {
 
 // Default product data structure
 const Product = {
@@ -147,4 +147,4 @@ const Product = {
   );
 };
 
-export default lifeMxlInternalReplacementFilter;
+export default LifeMxlInternalReplacementFilter;

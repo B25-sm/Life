@@ -68,7 +68,7 @@ const MediaWithText = () => {
                 <div className="section__block reading-width rte">
                   <p>
                     Your Life Ionizer is an advanced water purification system designed to provide clean, healthy, and ionized water for your home. To maintain its peak performance and ensure the highest water quality, it is essential to use high-quality replacement filters. These filters are specifically engineered to effectively remove harmful contaminants such as chlorine, heavy metals, and other impurities that can affect both the taste and safety of your drinking water.<br/>
-                    <br/>By regularly replacing your ionizer's filters, you can enjoy consistently pure and refreshing water with enhanced ionization efficiency. Clean water contributes to better health, improved hydration, and a superior taste experience. Each filter is designed to work seamlessly with your specific ionizer model, ensuring optimal filtration and long-lasting performance.
+                    <br/>By regularly replacing your ionizer&apos;s filters, you can enjoy consistently pure and refreshing water with enhanced ionization efficiency. Clean water contributes to better health, improved hydration, and a superior taste experience. Each filter is designed to work seamlessly with your specific ionizer model, ensuring optimal filtration and long-lasting performance.
                   </p>
                 </div>
               </div>

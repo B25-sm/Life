@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import styles from '@/styles/Footer.module.css';
 
 const Footer = () => {
@@ -41,8 +42,8 @@ const Footer = () => {
           <div className={`footer-col footer-col--text footer-col--not-collapsed ${styles.footerCol}`} data-cc-animate data-cc-animate-delay="0.07s">
             <div className={`footer-block mb-8 text-start ${styles.footerBlock}`}>
               <div className="media relative" style={{ maxWidth: '300px',gap:'30px' }}>
-                <img 
-                  src="//lifeionizers.com/cdn/shop/files/Ionizer_Logo.png?v=1729125043&width=230" 
+                <Image 
+                  src="https://lifeionizers.com/cdn/shop/files/Ionizer_Logo.png?v=1729125043&width=230" 
                   className={`footer-block__image ${styles.footerBlockImage}`} 
                   style={{ objectPosition: '50.0% 50.0%' }} 
                   loading="lazy" 

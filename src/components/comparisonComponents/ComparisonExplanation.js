@@ -24,12 +24,12 @@ const ComparisonExplanation = () => {
                     <div className="card__rte flex-auto rte">
                       <p>
                         The most efficient ionizer plates available in any brand of ionizer industry-wide. 
-                        Life's new XL Matrix™ GRID plates increase the efficiency of the ionization process 
+                        Life&apos;s new XL Matrix™ GRID plates increase the efficiency of the ionization process 
                         by providing more edges for energy to transfer from the plates and into the water – 
-                        where alkaline water is actually ionized. Life's new high efficiency XL Matrix™ 
+                        where alkaline water is actually ionized. Life&apos;s new high efficiency XL Matrix™ 
                         GRID plates produce the highest pH and antioxidant ORP levels you can get in a 
                         home ionizer at full flow rates. Competing ionizers have to slow the flow of water 
-                        way down to try and match Life's performance.
+                        way down to try and match Life&apos;s performance.
                       </p>
                       <h5>Customized Filtration</h5>
                       <p>
@@ -52,20 +52,20 @@ const ComparisonExplanation = () => {
                     <h3 className="card__title">pH, ORP, & Hydrogen Specifications</h3>
                     <div className="card__rte flex-auto rte">
                       <p>
-                        Life MicroMembrane™ technology puts more health in every glass Life's new high 
+                        Life MicroMembrane™ technology puts more health in every glass Life&apos;s new high 
                         efficiency Micromembranes enable our new 2021 M Series XL ionizers to reach higher 
                         pH and antioxidant ORP values than ever before! You get more acid-fighting pH balance, 
                         and more age-fighting antioxidant potential in every glass of ionized alkaline water 
-                        you drink! Competing ionizers with conventional membranes can't even come close
+                        you drink! Competing ionizers with conventional membranes can&apos;t even come close
                       </p>
                       <h5>Power System</h5>
                       <p>
-                        Perfectly matched power: Combine Life's new XL Power™ supplies with XL Matrix GRID 
-                        plates and you'll get the highest pH and antioxidant ORP levels possible. Life's 
+                        Perfectly matched power: Combine Life&apos;s new XL Power™ supplies with XL Matrix GRID 
+                        plates and you&apos;ll get the highest pH and antioxidant ORP levels possible. Life&apos;s 
                         high efficiency XL Power™ is perfectly matched to perform with XL Matrix GRID™ 
                         plates to produce the highest possible pH and antioxidant ORP levels with energy-saving 
                         efficiency.You get the highest levels of acid fighting alkalinity and age-fighting 
-                        antioxidant potential possible. Competing ionizers can't even come close: The healthiest 
+                        antioxidant potential possible. Competing ionizers can&apos;t even come close: The healthiest 
                         ionized alkaline water in the world is made by Life.
                       </p>
                       <h5>Unique Options and Add on Features</h5>

@@ -3,7 +3,6 @@ import styles from '@/styles/certificationsStyles/CertificationsDefinitions.modu
 const CertificationsDefinitions = () => {
     return (
         <div id="shopify-section-template--25503188386080__rich_text_pqR8BE" className="shopify-section cc-rich-text">
-            <link href="//lifeionizers.com/cdn/shop/t/6/assets/text-overlay.css?v=67113652353100091651758104083" rel="stylesheet" type="text/css" media="all" />
             <div className={`section color-scheme--transparent cc-animate-init cc-animate-in ${styles.definitionsSection}`} id="template--25503188386080__rich_text_pqR8BE" data-cc-animate>
                 <div className="container flex justify-start text-start md-down:text-center">
                     <div className={`max-w-text-large ${styles.maxWidthLarge}`}>
@@ -22,7 +21,7 @@ const CertificationsDefinitions = () => {
                                     <strong>Japanese Ministry of Health</strong>&nbsp;– The Japanese equivalent to the U.S. FDA.
                                 </li>
                             </ul>
-                            <p>For information regarding further certifications please refer to the individual company's website.</p>
+                            <p>For information regarding further certifications please refer to the individual company&apos;s website.</p>
                         </div>
                     </div>
                 </div>

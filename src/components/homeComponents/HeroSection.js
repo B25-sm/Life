@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import styles from '@/styles/homeStylings/HeroSection.module.css';
 
 export default function HeroSection() {
@@ -173,10 +174,12 @@ export default function HeroSection() {
                     }}
                   >
                     <source src="https://lifeionizers.com/cdn/shop/videos/c/vp/a917f44135144e5fbeaecd172d52aa01/a917f44135144e5fbeaecd172d52aa01.HD-1080p-2.5Mbps-39343849.mp4?v=0" type="video/mp4" />
-                    <img 
+                    <Image 
                       loading="lazy" 
                       alt="lifeioninzers homepagevideo compressed" 
-                      src="https://lifeionizers.com/cdn/shop/files/preview_images/a917f44135144e5fbeaecd172d52aa01.thumbnail.0000000000_small.jpg?v=1733526164" 
+                      src="https://lifeionizers.com/cdn/shop/files/preview_images/a917f44135144e5fbeaecd172d52aa01.thumbnail.0000000000_small.jpg?v=1733526164"
+                      width={1920}
+                      height={1080}
                     />
                   </video>
                 </div>

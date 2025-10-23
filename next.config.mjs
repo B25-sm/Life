@@ -23,6 +23,19 @@ const nextConfig = {
       },
     ],
   },
+  async headers() {
+    return [
+      {
+        source: '/(.*)',
+        headers: [
+          {
+            key: 'Permissions-Policy',
+            value: 'payment=(self "https://cdn.shopify.com" "https://lifeionizers.com")'
+          }
+        ]
+      }
+    ];
+  }
 };
 
 export default nextConfig;

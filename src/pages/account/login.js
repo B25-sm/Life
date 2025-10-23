@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect } from 'react';
+import Link from 'next/link';
 
 const LoginSection = () => {
   useEffect(() => {
@@ -153,7 +154,7 @@ const LoginSection = () => {
             </div>
             <p className="mt-8 mb-0 text-center">
               New customer?{' '}
-              <a className="link" href="/account/register">Create an account</a>
+              <Link className="link" href="/account/register">Create an account</Link>
             </p>
           </form>
         </div>

@@ -71,8 +71,8 @@ const ContactForm = () => {
           <div className={styles.formContainer}>
             <div className={styles.contentBox}>
               <div className={styles.contentBox8}>
-                <h2>Let's Connect</h2>
-                <p>Do you have any inquiries, concerns, accolades, or innovative product suggestions? We are eager to hear from you! Your feedback holds significant value, whether you wish to simply reach out or present a groundbreaking idea. Please don't hesitate to get in touch with us today.</p>
+                <h2>Let&apos;s Connect</h2>
+                <p>Do you have any inquiries, concerns, accolades, or innovative product suggestions? We are eager to hear from you! Your feedback holds significant value, whether you wish to simply reach out or present a groundbreaking idea. Please don&apos;t hesitate to get in touch with us today.</p>
               </div>
               <div className={styles.contentBox9}>
                 <h6>

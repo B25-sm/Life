@@ -13,7 +13,7 @@ const TestimonialsHeader = () => {
               <h1>+600,000 SATISFIED CUSTOMERS</h1>
               <h1>AND COUNTING</h1>
               <p>★★★★★</p>
-              <p>We believe in building ongoing relationships with our amazing customers. Therefore, we stay committed to providing the world's best water long after you purchase our products.</p>
+              <p>We believe in building ongoing relationships with our amazing customers. Therefore, we stay committed to providing the world&apos;s best water long after you purchase our products.</p>
             </div>
           </div>
         </div>

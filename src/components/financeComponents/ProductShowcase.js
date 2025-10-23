@@ -84,7 +84,7 @@ const ProductShowcase = () => {
       <div className={styles.section}>
         <div className={styles.container}>
           <div className={styles.header}>
-            <h2>✔️ It's ready and set. Just go.</h2>
+            <h2>✔️ It&apos;s ready and set. Just go.</h2>
           </div>
           <div className={styles.showcaseContainer}>
             <div className={styles.imageContainer}>

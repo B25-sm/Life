@@ -1,6 +1,7 @@
 'use client';
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import styles from '@/styles/Header.module.css';
 
 const Header = () => {
@@ -85,8 +86,9 @@ const Header = () => {
                                         ariaAutoComplete="list" 
                                         ariaControls="predictive-search-results" 
                                         ariaOwns="predictive-search-results" 
-                                        ariaHaspopup="listbox" 
+                                        ariaHaspopup="listbox"
                                         ariaExpanded={isSearchOpen}
+                                        aria-controls="predictive-search-results"
                                         spellCheck="false"
                                     />
                                     <custom-select id="product_types" className={`search__product-types absolute left-0 top-0 bottom-0 js-search-product-types ${styles.search__productTypes}`} ref={productTypeRef}>
@@ -101,15 +103,15 @@ const Header = () => {
                                                 onClick={() => setIsProductTypeOpen(!isProductTypeOpen)}
                                             >
                                                 <span className="text-start">{productType || 'All'}</span>
-                                                <svg width="20" height="20" viewBox="0 0 24 24" className={`${styles.icon}`} role="presentation" focusable="false" ariaHidden="true">
+                                                <svg width="20" height="20" viewBox="0 0 24 24" className={`${styles.icon}`} role="presentation" focusable="false" aria-hidden="true">
                                                     <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                 </svg>
                                             </button>
-                                            <ul className={`absolute ${isProductTypeOpen ? styles.visible : styles.invisible} ${styles.customSelect__listbox}`} role="listbox" tabIndex="-1" ariaHidden={!isProductTypeOpen}>
-                                                <li className={`js-option ${styles.customSelect__option}`} id="product_types-opt-default" role="option" data-value="" onClick={() => handleProductTypeSelect('')}>
+                                            <ul className={`absolute ${isProductTypeOpen ? styles.visible : styles.invisible} ${styles.customSelect__listbox}`} role="listbox" tabIndex="-1" aria-hidden={!isProductTypeOpen}>
+                                                <li className={`js-option ${styles.customSelect__option}`} id="product_types-opt-default" role="option" data-value="" onClick={() => handleProductTypeSelect('')} aria-selected={productType === ''}>
                                                     <span className="pointer-events-none">All</span>
                                                 </li>
-                                                <li className={`flex items-center js-option ${styles.customSelect__option}`} id="product_types-opt-0" role="option" data-value="water ionizer" onClick={() => handleProductTypeSelect('water ionizer')}>
+                                                <li className={`flex items-center js-option ${styles.customSelect__option}`} id="product_types-opt-0" role="option" data-value="water ionizer" onClick={() => handleProductTypeSelect('water ionizer')} aria-selected={productType === 'water ionizer'}>
                                                     <span className="pointer-events-none">water ionizer</span>
                                                 </li>
                                             </ul>
@@ -118,27 +120,27 @@ const Header = () => {
                                     <input type="hidden" id="product_type_input" name="filter.p.product_type" value={productType}/>
                                     <button type="button" className={`search__reset text-current vertical-center absolute focus-inset js-search-reset ${styles.search__reset}`} hidden>
                                         <span className="visually-hidden">Reset</span>
-                                        <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" fill="none" fillRule="evenodd" strokeLinejoin="round" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                        <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.5" fill="none" fillRule="evenodd" strokeLinejoin="round" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                             <path d="M5 19 19 5M5 5l14 14"/>
                                         </svg>
                                     </button>
                                 </search-form>
                                 <div className="js-search-results" tabIndex="-1" data-predictive-search></div>
-                                <span className="js-search-status visually-hidden" role="status" ariaHidden="true"></span>
+                                <span className="js-search-status visually-hidden" role="status" aria-hidden="true"></span>
                             </form>
                             <div className={`overlay fixed top-0 right-0 bottom-0 left-0 js-search-overlay ${styles.overlay}`}></div>
                         </predictive-search>
                     </div>
                     
                     <div className={`header__icons flex justify-end mis-auto js-closes-menu ${styles.header__icons}`}>
-                        <a className={`text-current ${styles.header__icon}`} href="/account/login">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                        <Link className={`text-current ${styles.header__icon}`} href="/account/login">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                 <path d="M12 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.429a3.571 3.571 0 1 0 0 7.142 3.571 3.571 0 0 0 0-7.142zm0 10c2.558 0 5.114.471 7.664 1.411A3.571 3.571 0 0 1 22 18.19v3.096c0 .394-.32.714-.714.714H2.714A.714.714 0 0 1 2 21.286V18.19c0-1.495.933-2.833 2.336-3.35 2.55-.94 5.106-1.411 7.664-1.411zm0 1.428c-2.387 0-4.775.44-7.17 1.324a2.143 2.143 0 0 0-1.401 2.01v2.38H20.57v-2.38c0-.898-.56-1.7-1.401-2.01-2.395-.885-4.783-1.324-7.17-1.324z"/>
                             </svg>
                             <span className="visually-hidden">Log in</span>
-                        </a>
+                        </Link>
                         <a className={`${styles.relative} text-current ${styles.header__icon}`} id="cart-icon" href="/cart" data-no-instant>
-                            <svg width="24" height="24" viewBox="0 0 24 24" className={`icon--cart ${styles.icon}`} ariaHidden="true" focusable="false" role="presentation">
+                            <svg width="24" height="24" viewBox="0 0 24 24" className={`icon--cart ${styles.icon}`} aria-hidden="true" focusable="false" role="presentation">
                                 <path fill="currentColor" d="M17 18a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2c0-1.11.89-2 2-2M1 2h3.27l.94 2H20a1 1 0 0 1 1 1c0 .17-.05.34-.12.5l-3.58 6.47c-.34.61-1 1.03-1.75 1.03H8.1l-.9 1.63-.03.12a.25.25 0 0 0 .25.25H19v2H7a2 2 0 0 1-2-2c0-.35.09-.68.24-.96l1.36-2.45L3 4H1V2m6 16a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2c0-1.11.89-2 2-2m9-7 2.78-5H6.14l2.36 5H16Z"/>
                             </svg>
                             <span className="visually-hidden">Cart</span>
@@ -149,7 +151,7 @@ const Header = () => {
                     <main-menu className={`main-menu ${styles.mainMenu}`} data-menu-sensitivity="200">
                         <details className={`main-menu__disclosure ${styles.hasMotion} ${styles.mainMenu__disclosure}`} open={!isMobileMenuOpen}>
                             <summary className={`md:hidden ${styles.mainMenu__toggle}`} onClick={(e) => { e.preventDefault(); toggleMobileMenu(); }}>
-                                <span className={`${styles.mainMenu__toggle_icon} ${styles.mainMenu__toggleIcon}`} ariaHidden="true"></span>
+                                <span className={`${styles.mainMenu__toggle_icon} ${styles.mainMenu__toggleIcon}`} aria-hidden="true"></span>
                                 <span className="visually-hidden">Menu</span>
                             </summary>
                             <div className={`${styles.hasMotion} ${styles.justify_between} ${styles.mainMenu__content} ${isMobileMenuOpen ? 'open' : 'closed'}`}>
@@ -163,7 +165,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-nav-hover js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('water-systems'); }}>
                                                     <Link className={`${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="/collections/life-ionizer">
                                                         Water Systems
-                                                        <svg width="20" height="20" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </Link>
@@ -174,7 +176,7 @@ const Header = () => {
                                                             <li className="md:hidden">
                                                                 <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                     <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                             <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                         </svg>
                                                                         Back
@@ -194,7 +196,7 @@ const Header = () => {
                                                                                 </div>
                                                                                 <a className={` ${styles.childNav__item} ${styles.mainNav__item} ${styles.mainNav__itemContent}`} href="/collections/life-water-ionizer-mxl-series" data-no-instant>
                                                                                     Ionizer MXL Series
-                                                                                    <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                                         <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                                                     </svg>
                                                                                 </a>
@@ -203,57 +205,57 @@ const Header = () => {
                                                                         <div className="disclosure__panel ${styles.hasMotion}">
                                                                             <ul className={`${styles.mainNav__grandchild} ${styles.hasMotion} ${styles.mainNav__grandchild_grid} grid grid-cols-2 gap-theme md:grid md:nav-gap-x-8 md:nav-gap-y-4 md:nav-grid-cols-4 ${styles.mainNav__grandchild} ${styles.mainNav__grandchildGrid}`} role="list">
                                                                                 <li>
-                                                                                    <a className={`grand ${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-water-ionizer-mxl-5">
+                                                                                    <Link className={`grand ${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-water-ionizer-mxl-5">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-5_02.png?crop=center&height=300&v=1741812519&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-5" height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-5_02.png?crop=center&height=300&v=1741812519&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-5" height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-5
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-water-ionizer-mxl-7">
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-water-ionizer-mxl-7">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-7_02.png?crop=center&height=300&v=1741639916&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-7" height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-7_02.png?crop=center&height=300&v=1741639916&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-7" height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-7
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-9">
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-9">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-9_02.png?crop=center&height=300&v=1741812898&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-9" height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-9_02.png?crop=center&height=300&v=1741812898&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-9" height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-9
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-11">
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-11">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-11_02.png?crop=center&height=300&v=1741812957&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-11 " height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-11_02.png?crop=center&height=300&v=1741812957&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-11 " height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-11 
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-13">
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-13">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-13_02.png?crop=center&height=300&v=1741709229&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-13" height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-13_02.png?crop=center&height=300&v=1741709229&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-13" height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-13
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-15-undercounter">
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizer-mxl-15-undercounter">
                                                                                         <div className={`media ${styles.relative} mb-2 w-full grandchild-nav__image ${styles.grandchildNav__image}`} style={{paddingTop: '100%'}}>
-                                                                                            <img src="//lifeionizers.com/cdn/shop/files/MXL-15_Undercounter.png?crop=center&height=300&v=1741812375&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-15" height="300" width="300"/>
+                                                                                            <Image src="https://lifeionizers.com/cdn/shop/files/MXL-15_Undercounter.png?crop=center&height=300&v=1741812375&width=300" className="img-fit" loading="lazy" alt="Life Water Ionizer MXL-15" height="300" width="300"/>
                                                                                         </div>
                                                                                         Life Water Ionizer MXL-15
-                                                                                    </a>
+                                                                                    </Link>
                                                                                 </li>
                                                                                 <li className="col-start-1 col-end-3">
                                                                                     <a href="/collections/life-water-ionizer-mxl-series" className={`main-nav__item--go ${styles.mainNav__itemGo}`}>
                                                                                         Go to Ionizer MXL Series
-                                                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                                             <path d="m9.693 4.5 7.5 7.5-7.5 7.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                                                         </svg>
                                                                                     </a>
@@ -273,7 +275,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle}  ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('filters'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="#">
                                                         Ionizer Filters
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -284,7 +286,7 @@ const Header = () => {
                                                             <li className="md:hidden">
                                                                 <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                     <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                             <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                         </svg>
                                                                         Back
@@ -304,7 +306,7 @@ const Header = () => {
                                                                                 </div>
                                                                                 <a className={` ${styles.childNav__item} ${styles.mainNav__item} ${styles.mainNav__itemContent}`} href="/collections/life-ionizer-m-mx-mxl-series" data-no-instant>
                                                                                     M/MX/MXL Filter
-                                                                                    <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                                         <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                                                     </svg>
                                                                                 </a>
@@ -313,13 +315,13 @@ const Header = () => {
                                                                         <div className="disclosure__panel ${styles.hasMotion}">
                                                                             <ul className={`${styles.hasMotion} ${styles.mainNav__grandchild}`} role="list">
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-mxl-internal-replacement-filter">MXL Internal Replacement Filter 1</a>
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-mxl-internal-replacement-filter">MXL Internal Replacement Filter 1</Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/mxl-internal-replacement-filter">MXL Internal Replacement Filter 2</a>
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/mxl-internal-replacement-filter">MXL Internal Replacement Filter 2</Link>
                                                                                 </li>
                                                                                 <li>
-                                                                                    <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizers-mx-next-gen-x-filter-2017">Ionizers MX  Next Gen Filter 1</a>
+                                                                                    <Link className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/products/life-ionizers-mx-next-gen-x-filter-2017">Ionizers MX  Next Gen Filter 1</Link>
                                                                                 </li>
                                                                                 <li>
                                                                                     <a className={`grand${styles.relative} ${styles.grandchildNav__item} ${styles.mainNav__item}`} href="/search">Ionizers MX Next Gen Filter 2</a>
@@ -327,7 +329,7 @@ const Header = () => {
                                                                                 <li className="col-start-1 col-end-3">
                                                                                     <a href="/collections/life-ionizer-m-mx-mxl-series" className={`${styles.mainNav__itemGo}`}>
                                                                                         Go to M/MX/MXL Filter
-                                                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                                             <path d="m9.693 4.5 7.5 7.5-7.5 7.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                                                         </svg>
                                                                                     </a>
@@ -347,7 +349,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('comparison'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="/pages/comparison">
                                                         Comparison
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -357,7 +359,7 @@ const Header = () => {
                                                         <li className="md:hidden">
                                                             <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                 <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                         <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                     </svg>
                                                                     Back
@@ -388,7 +390,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('learn'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="#">
                                                         Learn
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -398,7 +400,7 @@ const Header = () => {
                                                         <li className="md:hidden">
                                                             <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                 <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                         <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                     </svg>
                                                                     Back
@@ -412,7 +414,7 @@ const Header = () => {
                                                             <a className={`${styles.mainNav__item} ${styles.childNav__item}`} href="/pages/videos">Videos</a>
                                                         </li>
                                                         <li>
-                                                            <a className={`${styles.mainNav__item} ${styles.childNav__item}`} href="/blogs/news">Blog</a>
+                                                            <Link className={`${styles.mainNav__item} ${styles.childNav__item}`} href="/blogs/news">Blog</Link>
                                                         </li>
                                                         <li>
                                                             <Link className={`${styles.mainNav__item} ${styles.childNav__item}`} href="/" ariaCurrent="page">Studies</Link>
@@ -432,7 +434,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('testimonials'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="/pages/testimonials">
                                                         Testimonials
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -442,7 +444,7 @@ const Header = () => {
                                                         <li className="md:hidden">
                                                             <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                 <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                         <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                     </svg>
                                                                     Back
@@ -476,7 +478,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('about'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="/pages/about">
                                                         About Us
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -486,7 +488,7 @@ const Header = () => {
                                                         <li className="md:hidden">
                                                             <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                 <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                         <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                     </svg>
                                                                     Back
@@ -508,7 +510,7 @@ const Header = () => {
                                                 <summary className={`${styles.mainNav__item__toggle} ${styles.relative} js-toggle ${styles.mainNav__itemToggle} ${styles.jsNavHover}`} onClick={(e) => { e.preventDefault(); toggleDropdown('support'); }}>
                                                     <a className={` ${styles.mainNav__item} ${styles.mainNav__itemPrimary} ${styles.mainNav__itemContent}`} href="/pages/support">
                                                         Support
-                                                        <svg width="24" height="24" viewBox="0 0 24 24" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                             <path d="M20 8.5 12.5 16 5 8.5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
                                                         </svg>
                                                     </a>
@@ -518,7 +520,7 @@ const Header = () => {
                                                         <li className="md:hidden">
                                                             <button type="button" className={`${styles.mainNav__item__back} ${styles.relative} js-back ${styles.mainNav__item} ${styles.mainNav__itemBack}`} onClick={() => setActiveDropdown(null)}>
                                                                 <div className={` text-start ${styles.mainNav__itemContent}`}>
-                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" ariaHidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
+                                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" role="presentation" className={`${styles.icon}`}>
                                                                         <path d="m6.797 11.625 8.03-8.03 1.06 1.06-6.97 6.97 6.97 6.97-1.06 1.06z"/>
                                                                     </svg>
                                                                     Back

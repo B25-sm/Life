@@ -11,13 +11,13 @@ const FinanceDisclaimer = () => {
           <div className={styles.maxWidthTextLarge}>
             <div className={styles.sectionContent}>
               <p className={styles.disclaimerText}>
-                *Please note, your financial institution may charge you one or more non-sufficient funds or overdraft fees if any loan payment exceeds your account's available balance. If you pay with a credit card, your credit card issuer may charge interest and/or fees. *Subject to approval of credit application. Rates range from 0% APR to 29.99% APR, resulting in, for example, 36 monthly payments of $32.26 at 9.99% APR, per $1,000 borrowed. APRs will vary depending on credit qualifications, loan amount, and term. Bread Pay™ loans are made by Comenity Capital Bank, a Bread Financial company. Bank.
+                *Please note, your financial institution may charge you one or more non-sufficient funds or overdraft fees if any loan payment exceeds your account&apos;s available balance. If you pay with a credit card, your credit card issuer may charge interest and/or fees. *Subject to approval of credit application. Rates range from 0% APR to 29.99% APR, resulting in, for example, 36 monthly payments of $32.26 at 9.99% APR, per $1,000 borrowed. APRs will vary depending on credit qualifications, loan amount, and term. Bread Pay™ loans are made by Comenity Capital Bank, a Bread Financial company. Bank.
               </p>
               
               <h3 className={styles.sectionTitle}>Important Financing Information</h3>
               
               <p className={styles.sectionParagraph}>
-                When applying for financing through <strong>Bread Pay™</strong>, it's essential to understand the terms and conditions associated with your loan. Here's what you need to know:
+                When applying for financing through <strong>Bread Pay™</strong>, it&apos;s essential to understand the terms and conditions associated with your loan. Here&apos;s what you need to know:
               </p>
               
               <h4 className={styles.subsectionTitle}>Potential Bank Fees</h4>

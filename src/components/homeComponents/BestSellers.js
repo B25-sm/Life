@@ -48,7 +48,7 @@ const BestSellers = () => {
                 </div>
                 <div className={styles['sl-text']}>
                   <h4 className={styles['sl-text-h4']}>{seller.title}</h4>
-                  <p className={styles['sl-text-p']}>"{seller.testimonial}"</p>
+                  <p className={styles['sl-text-p']}>&quot;{seller.testimonial}&quot;</p>
                   <h6 className={styles['sl-text-h6']}>- {seller.author}</h6>
                   <div className={styles['sell-btn']}>
                     <a href={seller.link} className={styles['sell-btn-a']}>Learn More</a>

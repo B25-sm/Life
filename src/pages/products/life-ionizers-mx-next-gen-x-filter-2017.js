@@ -9,7 +9,7 @@ import ProductFeatures from '@/components/ProductComponents/ProductFeatures';
 import WhyChooseFilters from '@/components/ProductComponents/WhyChooseFilters';
 import { useEffect } from 'react';
 
-const lifeIonizersMxNextGenXFilter2017 = () => {
+const LifeIonizersMxNextGenXFilter2017 = () => {
 
     const Product = {
         // Basic product information
@@ -226,4 +226,4 @@ const lifeIonizersMxNextGenXFilter2017 = () => {
     );
 }
 
-export default lifeIonizersMxNextGenXFilter2017
+export default LifeIonizersMxNextGenXFilter2017

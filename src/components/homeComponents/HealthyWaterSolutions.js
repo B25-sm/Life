@@ -57,7 +57,7 @@ export default function HealthyWaterSolutions() {
             <p>
               <br/>
               Say goodbye to chlorine, sediment, and heavy metals. Our <strong>Whole House Solutions</strong>
-              provide the ultimate in water purification and filtration, protecting your family's health, leaving your skin and hair softer, and extending the life of your appliances.
+              provide the ultimate in water purification and filtration, protecting your family&apos;s health, leaving your skin and hair softer, and extending the life of your appliances.
             </p>
           </div>
           <div className={styles.newLifeHealthyWaterSolutionHolder}>

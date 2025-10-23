@@ -22,9 +22,9 @@ const ContactHero = () => {
           </div>
           <div className={styles.container}>
             <div className={styles.textOverlay}>
-              <h1 className={styles.heading}>Let's Connect</h1>
+              <h1 className={styles.heading}>Let&apos;s Connect</h1>
               <div className={styles.content}>
-                <p>Do you have any inquiries, concerns, accolades, or innovative product suggestions? We are eager to hear from you! Your feedback holds significant value, whether you wish to simply reach out or present a groundbreaking idea. Please don't hesitate to get in touch with us today.</p>
+                <p>Do you have any inquiries, concerns, accolades, or innovative product suggestions? We are eager to hear from you! Your feedback holds significant value, whether you wish to simply reach out or present a groundbreaking idea. Please don&apos;t hesitate to get in touch with us today.</p>
               </div>
             </div>
           </div>

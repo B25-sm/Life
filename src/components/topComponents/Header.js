@@ -237,7 +237,7 @@ const Header = () => {
                 aria-controls="predictive-search-results"
                 aria-owns="predictive-search-results"
                 aria-haspopup="listbox"
-                aria-expanded="false"
+                aria-expanded={searchResults.length > 0}
                 spellCheck="false"
               />
               
@@ -268,6 +268,7 @@ const Header = () => {
                         role="option" 
                         data-value={type.value}
                         onClick={() => setSelectedProductType(type.value)}
+                        aria-selected={selectedProductType === type.value}
                       >
                         <span className={styles.optionText}>{type.label}</span>
                       </li>

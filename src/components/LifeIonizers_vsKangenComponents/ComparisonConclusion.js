@@ -44,15 +44,15 @@ const ComparisonConclusion = () => {
               </p>
               <p>
                 <strong>What about Enagic Kangen?</strong>
-                They never upgrade their machine, it's still using mid 1990's technology. Think about it: Buying a Kangen machine is like buying a 1990's computer running Windows 95 – and paying twice as much for it as you would a brand new computer!
+                They never upgrade their machine, it&apos;s still using mid 1990&apos;s technology. Think about it: Buying a Kangen machine is like buying a 1990&apos;s computer running Windows 95 – and paying twice as much for it as you would a brand new computer!
               </p>
               <p>
                 <strong>So why is the Kangen machine so expensive</strong>
-                if it's built with such old technology? Because the Kangen machine is sold through a multi-level marketing pyramid. What you're paying for when you buy a Kangen machine isn't quality or technology; you're paying multi-level marketer's commissions. Multi-level marketing makes everything more expensive.
+                if it&apos;s built with such old technology? Because the Kangen machine is sold through a multi-level marketing pyramid. What you&apos;re paying for when you buy a Kangen machine isn&apos;t quality or technology; you&apos;re paying multi-level marketer&apos;s commissions. Multi-level marketing makes everything more expensive.
               </p>
               <p>
                 <strong>Get more with LIFE Ionizers.</strong>
-                You'll get more of the acid-fighting alkalinity and age-fighting antioxidant potential you want, without the rip-off prices of multi-level marketing, we guarantee it
+                You&apos;ll get more of the acid-fighting alkalinity and age-fighting antioxidant potential you want, without the rip-off prices of multi-level marketing, we guarantee it
               </p>
             </div>
           </div>
